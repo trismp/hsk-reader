@@ -351,16 +351,27 @@
       <p class="filter-note" id="filter-note" aria-live="polite" lang="zh-CN" hidden></p>
       <div class="cards ${listClass()}" id="genre-list"></div>`);
     refreshGenreList();
+    // Back from a story: the list opens where the reader left it, or else with that story's card in view.
+    const y = listScroll[`${settings.level}|${id}`];
+    if (y) window.scrollTo(0, y);
+    const card = lastStory && app.querySelector(`.card-link[href^="#/read/${encodeURIComponent(lastStory)}/"]`)?.closest(".card");
+    if (card) {
+      const r = card.getBoundingClientRect();
+      if (r.top < headerHeight() || r.bottom > window.innerHeight - 70) window.scrollTo(0, Math.max(0, r.top + window.scrollY - window.innerHeight / 3));
+    }
   }
+  // Where each genre list was scrolled to (per level: the lists differ), for this visit to the app.
+  const listScroll = {};
+  let lastStory = "";   // the story the reader opened last, to find its card in the list
 
-  // Sorting and filters, remembered for each genre until the app is closed or reloaded.
+  // Sorting and filters for each genre, kept in this browser (also after the app is closed).
   const SORT_GROUPS = [
     { key: "sort", label: "排序", options: [["default", "默认"], ["short", "字数少→多"], ["long", "字数多→少"]] },
     { key: "done", label: "进度", options: [["all", "全部"], ["no", "未读完"], ["yes", "已读完"]] },
     { key: "shelf", label: "收藏", options: [["all", "全部"], ["no", "未收藏"], ["yes", "已收藏"]] },
   ];
   const SORT_DEFAULT = { sort: "default", done: "all", shelf: "all" };
-  const genreViews = {};
+  const genreViews = store.get("hsk.genreViews", {});
   let genrePage = null;
   const genreView = (id) => genreViews[id] || (genreViews[id] = { ...SORT_DEFAULT });
   const isFinished = (s) => (progress[s.id]?.done?.length || 0) >= s.chapter_count;
@@ -398,11 +409,13 @@
       const b = e.target.closest("[data-sort]");
       if (!b) return;
       genreView(genrePage.id)[b.dataset.sort] = b.dataset.val;
+      store.set("hsk.genreViews", genreViews);
       refreshGenreList();
     });
     $("filter-note").addEventListener("click", (e) => {
       if (!e.target.closest("#filter-clear")) return;
       Object.assign(genreView(genrePage.id), { done: "all", shelf: "all" });
+      store.set("hsk.genreViews", genreViews);
       refreshGenreList();
     });
   }
@@ -1155,7 +1168,14 @@
     if (hash === "#/words") return renderWords();
     return renderDiscover();
   }
+  // Leaving a genre list: remember how far down it was. Opening a story: remember which one.
+  let lastHash = location.hash;
   window.addEventListener("hashchange", () => {
+    const left = lastHash.match(/^#\/genre\/([^/]+)$/);
+    if (left) listScroll[`${settings.level}|${decodeURIComponent(left[1])}`] = window.scrollY;
+    const opened = location.hash.match(/^#\/read\/([^/]+)/);
+    if (opened) lastStory = decodeURIComponent(opened[1]);
+    lastHash = location.hash;
     openPanel = "";
     Promise.resolve(route()).catch((err) => show(`<p class="empty">Could not load (${esc(err.message)}).</p>`));
   });
