@@ -461,6 +461,8 @@
   let currentTokens = [];
   let tokenSentence = [];
   let plainAfter = [];     // punctuation after each word, to copy a highlighted phrase
+  let tokenSentId = [];    // which sentence of the page each word is in (for 整句意思)
+  let sentCount = 0;
   let currentStory = null;
   let currentFile = "", currentChapter = 0;   // which text the highlights belong to
   let readState = null;    // {id, n, total} while a story is open
@@ -472,7 +474,8 @@
     let pending = [];
     const flush = () => {
       const text = sentence.replace(/^[”’」』）)\s]+/, "").trim(); // a closing quote belongs to the previous sentence
-      pending.forEach((i) => { tokenSentence[i] = text; });
+      pending.forEach((i) => { tokenSentence[i] = text; tokenSentId[i] = sentCount; });
+      sentCount++;
       sentence = ""; pending = [];
     };
     const html = tokens.map((t) => {
@@ -518,7 +521,7 @@
     currentFile = id + (easy ? ".mid" : "");
     currentChapter = n;
 
-    currentTokens = []; tokenSentence = []; plainAfter = [];
+    currentTokens = []; tokenSentence = []; plainAfter = []; tokenSentId = []; sentCount = 0;
     // titles are tappable too: render them like a one-line paragraph
     const inline = (tokens) => renderParagraph(tokens || []).replace(/^<p>|<\/p>$/g, "");
     const titleHtml = s.title_tokens ? inline(s.title_tokens) : esc(s.title);
@@ -810,6 +813,7 @@
     $("popup-more").innerHTML = others.map(([p, ms]) =>
       `<p><span class="more-py">${esc(p)}</span> ${esc(ms.join("; "))}</p>`).join("");
     $("popup-hl").innerHTML = popupHlRow();
+    showTrans(false);
     updateSaveButton();
     $("popup").hidden = false;
     setPopupExpanded(false);
@@ -877,15 +881,51 @@
   $("popup").addEventListener("mousedown", (e) => { if (!e.target.closest("button")) pullStart(e.clientY); });
   window.addEventListener("mouseup", (e) => pullEnd(e.clientY));
 
+  // 整句意思: the English of the sentence the tapped word is in (stories that have translations).
+  const sentenceTrans = () => popupIndex >= 0 && currentStory?.trans?.[tokenSentence[popupIndex]];
+  function showTrans(on) {
+    app.querySelectorAll(".sent-ul").forEach((x) => x.classList.remove("sent-ul"));
+    const en = sentenceTrans(), box = $("popup-trans"), btn = $("popup-trans-btn");
+    btn.hidden = !en;
+    btn.innerHTML = `${PILL_ICON.lines}<span>整句意思</span>`;
+    btn.setAttribute("aria-pressed", String(Boolean(on && en)));
+    btn.classList.toggle("ghost", Boolean(on && en));   // like 已加入: shaded while it is open
+    box.innerHTML = on && en ? `<p class="trans-en">${esc(en)}</p>` : "";
+    if (!on || !en) return;
+    // underline that sentence in the story while its meaning shows
+    const id = tokenSentId[popupIndex];
+    const idx = tokenSentId.map((s, i) => (s === id ? i : -1)).filter((i) => i >= 0);
+    const lo = Math.min(...idx), hi = Math.max(...idx);
+    for (const i of idx) app.querySelector(`.w[data-i="${i}"]`)?.classList.add("sent-ul");
+    app.querySelectorAll(".pu").forEach((x) => { const a = Number(x.dataset.a); if (a >= lo && a <= hi) x.classList.add("sent-ul"); });
+    // the word box must not hide the sentence: scroll it up just above the box
+    const marked = [...app.querySelectorAll(".sent-ul")];
+    const bottom = Math.max(...marked.map((x) => x.getBoundingClientRect().bottom));
+    const top = Math.min(...marked.map((x) => x.getBoundingClientRect().top));
+    const boxTop = $("popup").getBoundingClientRect().top;
+    if (bottom > boxTop - 12) window.scrollBy({ top: Math.min(bottom - boxTop + 24, top - headerHeight() - 8), behavior: "smooth" });
+  }
+  // tap 整句意思 to show the sentence's English, tap again to hide it
+  $("popup-trans-btn").addEventListener("click", (e) => {
+    e.stopPropagation();   // the button is redrawn; the tap must not count as a tap outside the box
+    showTrans($("popup-trans-btn").getAttribute("aria-pressed") !== "true");
+  });
+
   function closePopup() {
     $("popup").hidden = true;
+    app.querySelectorAll(".sent-ul").forEach((x) => x.classList.remove("sent-ul"));
     app.querySelectorAll(".sel, .sel-hl").forEach((x) => x.classList.remove("sel", "sel-hl"));
     selectedEl = null; popupToken = null; popupIndex = -1;
   }
+  const PILL_ICON = {
+    plus: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>',
+    check: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+    lines: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg>',
+  };
   function updateSaveButton() {
     const isSaved = popupToken && saved[wordKey(popupToken[0], popupToken[1])];
     const btn = $("popup-save");
-    btn.textContent = isSaved ? "✓ 已加入" : "＋ 生词本";
+    btn.innerHTML = isSaved ? `${PILL_ICON.check}<span>已加入</span>` : `${PILL_ICON.plus}<span>生词本</span>`;
     btn.title = isSaved ? "从生词本移除 Remove from My Words" : "加入生词本 Add to My Words";
     btn.classList.toggle("ghost", Boolean(isSaved));
   }

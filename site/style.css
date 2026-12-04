@@ -291,10 +291,19 @@ rt { font: 500 .5em var(--ui-font); color: var(--ink-soft); letter-spacing: 0; }
   position: absolute; top: 8px; right: 10px; width: 32px; height: 32px; border: 0; background: none;
   font-size: 24px; color: var(--ink-soft); cursor: pointer; border-radius: 8px;
 }
-.popup-head { display: flex; align-items: center; gap: 8px; padding-right: 32px; }
-/* small pill: text centred inside it, and the pill centred on the word's characters */
-.popup-head .save-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; padding: 6px 10px;
-  border-radius: 999px; font-size: 13px; line-height: 1; white-space: nowrap; }
+.popup-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; padding-right: 30px; }
+/* the word box's two actions: matching pills beside the word (they move under it when the word is long) */
+.popup-actions { display: flex; align-items: center; gap: 6px; }
+.pill-btn {
+  display: inline-flex; align-items: center; gap: 4px; height: 29px; padding: 0 10px 0 8px; border-radius: 999px;
+  border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent);
+  font-size: 12.5px; font-weight: 600; line-height: 1; white-space: nowrap; cursor: pointer;
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--accent) 28%, transparent); transition: background .15s, color .15s, box-shadow .15s;
+}
+.pill-btn svg { flex: none; }
+.pill-btn[hidden] { display: none; }
+/* done / open: the same colour, shaded instead of filled */
+.pill-btn.ghost { background: var(--accent-soft); color: var(--accent); border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); box-shadow: none; }
 .popup-word { font: 700 34px/1 var(--read-font); padding: 3px 0; }
 .popup-pinyin { margin-top: 2px; font-size: 18px; color: var(--accent); }
 .popup-meaning { margin: 6px 0 12px; color: var(--ink); font-size: 15px; }
@@ -309,6 +318,12 @@ rt { font: 500 .5em var(--ui-font); color: var(--ink-soft); letter-spacing: 0; }
 .w.hl3, .pu.hl3 { background: rgba(255, 92, 150, .32); }
 .pu.hl1, .pu.hl2, .pu.hl3 { border-radius: 0; }
 .hl-row { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
+/* 整句意思: a button, then the sentence's English; the sentence is underlined in the level colour meanwhile */
+.trans-row:empty { display: none; }
+.trans-row { margin: -2px 0 12px; }
+.trans-en { margin: 0; padding: 10px 12px; border-left: 3px solid var(--accent); border-radius: 4px; background: var(--accent-soft);
+  font-size: 15px; line-height: 1.5; color: var(--ink); }
+.w.sent-ul, .pu.sent-ul { text-decoration: underline 2px var(--accent); text-underline-offset: 7px; text-decoration-skip-ink: none; }
 .hl-label { font-size: 13px; font-weight: 600; color: var(--ink-soft); }
 .hl-dot { width: 28px; height: 28px; padding: 0; border-radius: 50%; border: 2px solid transparent; cursor: pointer;
   box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .08); }

@@ -292,6 +292,10 @@ def prepare(path: Path, level: int) -> tuple[dict, list[dict], dict]:
     story["sources"] = s["sources"]
     # an easier version (stories/mid) shares its story's date
     story["added"] = added_date(path if path.parent == STORIES else STORIES / path.name)
+    # sentence translations, keyed by the sentence as the app splits it: content/translations[/mid]/<id>.json
+    tr = ROOT / "content" / "translations" / ("" if path.parent == STORIES else "mid") / f"{path.stem}.json"
+    if tr.exists():
+        story["trans"] = json.loads(tr.read_text(encoding="utf-8"))
     story["title_tokens"] = tokens(s["title"], names, keywords)
     story["blurb_tokens"] = tokens(s.get("blurb_zh", ""), names, keywords)
     story["keywords"] = [
@@ -334,7 +338,7 @@ def build() -> None:
     for path in sorted(STORIES.glob("*.md")):
         story, chapters, report = prepare(path, CHECK_LEVEL)
         write_story(path.stem, story, chapters)
-        card = {**{k: v for k, v in story.items() if k not in ("keywords", "sources", "senses")},
+        card = {**{k: v for k, v in story.items() if k not in ("keywords", "sources", "senses", "trans")},
                 "title_tokens": brief(story["title_tokens"]), "blurb_tokens": brief(story["blurb_tokens"]),
                 "chapter_titles": [c["title"] for c in chapters]}
         print_report(story, chapters, report, CHECK_LEVEL)
