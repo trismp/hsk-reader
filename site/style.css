@@ -207,6 +207,9 @@ a.tile:hover, a.tile:focus-visible { transform: translateY(-2px); box-shadow: va
   display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 700;
   background: var(--accent-soft); color: var(--accent); white-space: nowrap;
 }
+/* a story added in the last two weeks that this reader has not opened */
+.badge.new { background: var(--accent); color: var(--on-accent); }
+.tile-new { margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 11px; }
 .badge.cat { background: transparent; border: 1px solid var(--line); color: var(--ink-soft); font-weight: 500; }
 .empty { padding: 32px 0; color: var(--ink-soft); text-align: center; }
 .shelf-btn {

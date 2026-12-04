@@ -33,8 +33,10 @@ Run:  python tools/build_site.py
 """
 from __future__ import annotations
 
+import datetime
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -256,6 +258,19 @@ def all_senses(token_lists) -> dict:
     return out
 
 
+def added_date(path: Path) -> str:
+    """The day the story first came into the repository (git), so readers can see what is new.
+    Not committed yet: today. (The news workflow checks out the full history, so this works there too.)"""
+    try:
+        out = subprocess.run(["git", "log", "--diff-filter=A", "--follow", "--format=%ad", "--date=short", "--", str(path)],
+                             capture_output=True, text=True, cwd=ROOT, check=True).stdout.split()
+        if out:
+            return out[-1]
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    return datetime.date.today().isoformat()
+
+
 def prepare(path: Path, level: int) -> tuple[dict, list[dict], dict]:
     """(story fields, chapters as tokens, level report) for one story file."""
     s = parse_story(path)
@@ -275,6 +290,8 @@ def prepare(path: Path, level: int) -> tuple[dict, list[dict], dict]:
 
     story = {k: s.get(k, "") for k in ("id", "title", "title_en", "genre", "blurb_en", "blurb_zh", "date", "source")}
     story["sources"] = s["sources"]
+    # an easier version (stories/mid) shares its story's date
+    story["added"] = added_date(path if path.parent == STORIES else STORIES / path.name)
     story["title_tokens"] = tokens(s["title"], names, keywords)
     story["blurb_tokens"] = tokens(s.get("blurb_zh", ""), names, keywords)
     story["keywords"] = [

@@ -112,6 +112,15 @@
   // In 中级, stories show their easier version (title, summary, length) where there is one.
   async function getLibrary() {
     const lib = await getJSON("data/library.json");
+    if (!newSince) {   // first time: the newest batch (3 days back from the newest story) counts as new
+      const latest = lib.stories.reduce((m, s) => (s.genre !== "news" && s.added > m ? s.added : m), "");
+      if (latest) {
+        const d = new Date(`${latest}T00:00:00Z`);
+        d.setUTCDate(d.getUTCDate() - 3);
+        newSince = d.toISOString().slice(0, 10);
+        store.set("hsk.newSince", newSince);
+      }
+    }
     if (!store.get("hsk.doneFix", false)) {
       // Before, opening a story's last chapter marked it finished. Undo that once
       // (stories read since this change have a saved position, "pos").
@@ -202,7 +211,7 @@
       <article class="card">
         <a class="card-link" href="#/read/${encodeURIComponent(s.id)}/${start}">
           <div class="card-top">
-            ${s.date ? `<span class="badge">${esc(newsDate(s.date))}</span>` : `<span class="badge">${lengthLabel(s)}</span>`}
+            ${newBadge(s)}${s.date ? `<span class="badge">${esc(newsDate(s.date))}</span>` : `<span class="badge">${lengthLabel(s)}</span>`}
             <span class="meta">${fmt(s.characters)} 字</span>
             ${onlyHighBadge(s)}
             ${showGenre && genre ? `<span class="badge cat">${esc(genre.en)}</span>` : ""}
@@ -223,14 +232,23 @@
   };
   const byDate = (a, b) => String(b.date || "").localeCompare(String(a.date || ""));
 
-  function genreTile(g, n, extra = "") {
+  // New TO THIS READER: a story added since they started (the batch that was newest then, and every
+  // story after it) that they have not opened yet, for up to 30 days. Newer stories never take it away.
+  // (News have their own dates.) newSince is fixed the first time the library loads on this phone.
+  let newSince = store.get("hsk.newSince", "");
+  const isFresh = (s) => s.genre !== "news" && !progress[s.id] && s.added && newSince
+    && s.added >= newSince
+    && (Date.now() - new Date(`${s.added}T00:00:00`)) / 86400000 <= 30;
+  const newBadge = (s) => (isFresh(s) ? `<span class="badge new" lang="zh-CN">新</span>` : "");
+
+  function genreTile(g, n, extra = "", fresh = 0) {
     const soon = g.soon || n === 0;
     const inner = `
       <span class="tile-mark" lang="zh-CN" aria-hidden="true">${esc(g.mark)}</span>
       <span class="tile-zh" lang="zh-CN">${esc(g.zh)}</span>
       <span class="tile-en">${esc(g.en)}</span>
       <span class="tile-tag">${esc(g.tagline)}</span>
-      <span class="tile-count">${soon ? "Coming soon" : `${n} ${n === 1 ? "story" : "stories"}`}</span>`;
+      <span class="tile-count">${soon ? "Coming soon" : `${n} ${n === 1 ? "story" : "stories"}`}${fresh ? ` <span class="tile-new" lang="zh-CN">${fresh} 篇新</span>` : ""}</span>`;
     return soon
       ? `<div class="tile soon g-${esc(g.id)} ${extra}" aria-disabled="true">${inner}</div>`
       : `<a class="tile g-${esc(g.id)} ${extra}" href="#/genre/${esc(g.id)}">${inner}</a>`;
@@ -310,7 +328,7 @@
         ${genres.filter((g) => g.id !== "news")
           .map((g) => ({ g, n: count(g) }))
           .sort((a, b) => (a.g.soon || !a.n) - (b.g.soon || !b.n) || b.n - a.n)   // most stories first, "soon" last
-          .map(({ g, n }) => genreTile(g, n)).join("")}
+          .map(({ g, n }) => genreTile(g, n, "", stories.filter((s) => s.genre === g.id && isFresh(s)).length)).join("")}
       </div>`);
     $("level-pill").addEventListener("click", () => {
       // a reader who has never opened the level menu sees the button pulse; once is enough
@@ -366,7 +384,7 @@
 
   // Sorting and filters for each genre, kept in this browser (also after the app is closed).
   const SORT_GROUPS = [
-    { key: "sort", label: "排序", options: [["default", "默认"], ["short", "字数少→多"], ["long", "字数多→少"]] },
+    { key: "sort", label: "排序", options: [["default", "默认"], ["new", "最新"], ["short", "字数少→多"], ["long", "字数多→少"]] },
     { key: "done", label: "进度", options: [["all", "全部"], ["no", "未读完"], ["yes", "已读完"]] },
     { key: "shelf", label: "收藏", options: [["all", "全部"], ["no", "未收藏"], ["yes", "已收藏"]] },
   ];
@@ -383,7 +401,8 @@
     const box = $("genre-list");
     if (!box || !genrePage) return;
     const { id, all } = genrePage, v = genreView(id);
-    const order = v.sort === "short" ? (a, b) => a.characters - b.characters
+    const order = v.sort === "new" ? (a, b) => String(b.added || "").localeCompare(String(a.added || "")) || byDate(a, b)
+      : v.sort === "short" ? (a, b) => a.characters - b.characters
       : v.sort === "long" ? (a, b) => b.characters - a.characters
       : id === "news" ? byDate
       : (a, b) => Boolean(a.onlyHigh) - Boolean(b.onlyHigh)   // 中级: stories with an easy version first
