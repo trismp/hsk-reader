@@ -478,10 +478,18 @@
       sentCount++;
       sentence = ""; pending = [];
     };
+    // A quotation is one sentence: a 。 inside “…” ends it only when the quote closes.
+    let depth = 0, endedInQuote = false;
     const html = tokens.map((t) => {
       if (typeof t === "string") {
         sentence += t;
-        if (sentenceEnd.test(t)) flush();
+        let end = false;
+        for (const ch of t) {
+          if (ch === "“" || ch === "「") depth++;
+          else if ((ch === "”" || ch === "」") && depth > 0) { depth--; if (!depth && endedInQuote) end = true; }
+          else if (sentenceEnd.test(ch)) { if (depth) endedInQuote = true; else end = true; }
+        }
+        if (end) { endedInQuote = false; flush(); }
         const a = currentTokens.length - 1;            // the word just before it
         if (a >= 0) plainAfter[a] = (plainAfter[a] || "") + t;
         return `<span class="pu" data-a="${a}">${esc(t)}</span>`;
