@@ -7,7 +7,7 @@
  * reuse its own copy for 10 minutes (GitHub Pages sends max-age=600).
  * Bump VERSION when the app shell changes to clear old caches.
  */
-const VERSION = "hsk-reader-v60";
+const VERSION = "hsk-reader-v61";
 const SHELL = ["./", "index.html", "style.css?v=51", "app.js?v=48", "manifest.webmanifest",
   "data/library.json", "icons/icon-192.png"];
 
