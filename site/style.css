@@ -651,3 +651,13 @@ rt { font: 500 .5em var(--ui-font); color: var(--ink-soft); letter-spacing: 0; }
   .hero .title-actions { gap: 6px; }
 }
 @media (max-width: 340px) { :root { --hero-size: 6.8vw; } }
+
+/* share the app: a round button at the right of the top bar; a card to copy the message where phones' share menu is missing */
+.share-btn { margin-left: 4px; }
+@media (max-width: 719px) { .share-btn { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); margin-top: calc(env(safe-area-inset-top) / 2); } }
+.share-sheet { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; padding: 16px; background: rgb(0 0 0 / .35); }
+.share-sheet[hidden] { display: none; }
+.share-card { position: relative; width: min(440px, 100%); padding: 18px 18px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); box-shadow: 0 12px 40px rgb(0 0 0 / .2); }
+.share-card h2 { margin: 0 28px 4px 0; font-size: 18px; }
+.share-note { margin: 0 0 10px; color: var(--ink-soft); font-size: 14px; }
+.share-text { margin: 0 0 12px; padding: 10px 12px; white-space: pre-wrap; font: inherit; font-size: 14px; line-height: 1.5; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); max-height: 50vh; overflow: auto; user-select: text; }

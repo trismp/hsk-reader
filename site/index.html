@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="字游 Ziyou">
-  <link rel="stylesheet" href="style.css?v=51">
+  <link rel="stylesheet" href="style.css?v=52">
 </head>
 <body>
   <header class="topbar">
@@ -28,6 +28,7 @@
         <svg viewBox="0 0 24 24"><path d="M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v14h12V5zm2 3h8v2H8zm0 4h8v2H8zm0 4h5v2H8z"/></svg>
       </span><span class="tab-label"><span lang="zh-CN">生词本</span><span class="tab-en"> My Words</span></span><span class="count" id="saved-count"></span></a>
     </nav>
+    <button class="aa-btn share-btn" id="share-btn" aria-label="分享 Share the app" title="分享 Share"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="6.5" cy="12" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="M8.8 10.7l6.4-3.9M8.8 13.3l6.4 3.9"/></g></svg></button>
   </header>
 
   <main id="app" tabindex="-1"></main>
@@ -56,6 +57,16 @@
     <button class="hl-x" data-hl="x" aria-label="Cancel">×</button>
   </div>
 
+  <div class="share-sheet" id="share-sheet" role="dialog" aria-modal="true" aria-labelledby="share-title" hidden>
+    <div class="share-card">
+      <button class="popup-close" id="share-close" aria-label="Close">×</button>
+      <h2 id="share-title"><span lang="zh-CN">分享字游</span> Share Ziyou</h2>
+      <p class="share-note">Copy this message and send it to a friend.</p>
+      <pre class="share-text" id="share-text"></pre>
+      <button class="pill-btn" id="share-copy" lang="zh-CN">复制</button>
+    </div>
+  </div>
+
   <footer class="footer">
     <p>Myth and history stories are retold from <a href="https://zh.wikipedia.org" rel="noopener">Wikipedia</a> (CC BY-SA 4.0) and
       <a href="https://zh.wikisource.org" rel="noopener">Wikisource</a>; sources are linked under each story.
@@ -63,6 +74,6 @@
       HSK lists: <a href="https://github.com/drkameleon/complete-hsk-vocabulary" rel="noopener">complete-hsk-vocabulary</a> (MIT).</p>
   </footer>
 
-  <script src="app.js?v=48"></script>
+  <script src="app.js?v=49"></script>
 </body>
 </html>

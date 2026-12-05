@@ -1249,6 +1249,38 @@
   updateCount();
   Promise.resolve(route()).catch((err) => show(`<p class="empty">Could not load the library (${esc(err.message)}).</p>`));
 
+  // ---------- share the app ----------
+  // One message for every phone: the link, then how to add it to the home screen on iPhone and Android.
+  const APP_URL = "https://trismp.github.io/hsk-reader/";
+  const SHARE_TEXT = [
+    "字游 Ziyou: free Chinese stories for learners, with tap-to-translate, pinyin and a word list.",
+    APP_URL,
+    "",
+    "Add it to your home screen and it works like an app:",
+    "• Apple: open the link in Safari, tap the Share button (square with an arrow), then “Add to Home Screen”.",
+    "• Android: open the link in Chrome, tap the ⋮ menu, then “Add to Home screen” or “Install app”.",
+  ].join("\n");
+  const shareSheet = $("share-sheet");
+  const closeShare = () => { shareSheet.hidden = true; $("share-btn").focus(); };
+  $("share-btn").addEventListener("click", async () => {
+    if (navigator.share) {
+      try { await navigator.share({ title: "字游 Ziyou", text: SHARE_TEXT }); return; }
+      catch (err) { if (err && err.name === "AbortError") return; }   // closed by the reader: nothing to do
+    }
+    $("share-text").textContent = SHARE_TEXT;   // no share menu (most computers): show the message to copy
+    $("share-copy").textContent = "复制";
+    shareSheet.hidden = false;
+    $("share-copy").focus();
+  });
+  $("share-copy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(SHARE_TEXT); }
+    catch { const r = document.createRange(); r.selectNodeContents($("share-text")); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand("copy"); }
+    $("share-copy").textContent = "已复制 ✓";
+  });
+  $("share-close").addEventListener("click", closeShare);
+  shareSheet.addEventListener("click", (e) => { if (e.target === shareSheet) closeShare(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !shareSheet.hidden) closeShare(); });
+
   // ---------- installable app (PWA) ----------
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").then((reg) => {
