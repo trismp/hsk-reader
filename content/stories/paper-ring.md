@@ -6,7 +6,7 @@ blurb_en: She used to look after the little boy next door. Six years later he ar
 blurb_zh: 她小时候照顾过隔壁的小男孩。六年没见，他来到她的城市，长成了一个又高又帅的男人，说他一直在等。
 sources:
 names: 舒宁|Shū Níng|Shu Ning, 景行|Jǐng Xíng|Jing Xing, 小景|Xiǎo Jǐng|Little Jing, 舒宁姐|Shū Níng jiě|Sister Shu Ning, 小唐|Xiǎo Táng|Xiao Tang (Shu Ning's colleague), 南京|Nán jīng|Nanjing, 深圳|Shēn zhèn|Shenzhen, 上海|Shàng hǎi|Shanghai
-keywords: 邻居|lín jū|neighbour, 戒指|jiè zhi|ring, 糖纸|táng zhǐ|sweet wrapper, 建筑师|jiàn zhù shī|architect, 姐弟恋|jiě dì liàn|a relationship where the woman is older, 求婚|qiú hūn|to propose marriage, 长|zhǎng|to grow, 教|jiāo|to teach, 倒|dào|to pour
+keywords: 模型|mó xíng|model, 邻居|lín jū|neighbour, 戒指|jiè zhi|ring, 糖纸|táng zhǐ|sweet wrapper, 建筑师|jiàn zhù shī|architect, 姐弟恋|jiě dì liàn|a relationship where the woman is older, 求婚|qiú hūn|to propose marriage, 长|zhǎng|to grow, 教|jiāo|to teach, 倒|dào|to pour
 ---
 
 ## 第一章 六岁的小景
@@ -167,15 +167,15 @@ keywords: 邻居|lín jū|neighbour, 戒指|jiè zhi|ring, 糖纸|táng zhǐ|swe
 
 他也没有每天来找她。他还是在她加班的时候，在公司门口等着，可是只送到楼下，就走了。他还是记得她下雨会头疼，药会放在她的桌子上，人却不进来。
 
-有一个星期天，他打电话来，问她晚上有没有空，说他做了一锅汤。
+有一个星期天，他打电话来，问她晚上有没有空，说有个东西想给她看。
 
-舒宁去了。一进门，她就闻出来了，是盐水鸭的汤，是她奶奶以前每年冬天都会做的那种。奶奶走了以后，她再也没有喝过。
+舒宁去了。他的桌子上放着一个建筑模型，用白色的卡纸做的，一层一层，窗户都切得整整齐齐。她看了一眼，就认出来了。是她二十六岁那年设计的第一个图书馆。那次比赛她输了，图书馆从来没有盖起来。她难过了很久，只在电话里跟妈妈说过。
 
-“你怎么会做这个？”
+“你怎么会……”
 
-“我问了你妈，”他说，“学了一个月，做坏了好多次。你尝尝，是不是那个味道。”
+“你妈有一次跟我妈说起过，”他说，“我在网上找到了当年比赛的图，做了一个月，切坏了好多张纸。你看看，门是不是开在这边？”
 
-舒宁喝了一口，低下头，好久没有抬起来。
+舒宁蹲下来，看着那个小小的图书馆，好久没有站起来。
 
 ＊＊＊
 
