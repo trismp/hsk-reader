@@ -6,6 +6,8 @@
 2. CHECK: lists every line that states an age, a number of years/months, or refers
    back to something said or done earlier. A program can't judge these, so each one
    must be compared by hand with the scene it points to before publishing.
+3. KNOWS: lists every line where someone knows, remembers or was told something.
+   For each, ask: how could this person know it, and does the story show that?
 """
 import re
 import sys
@@ -14,6 +16,7 @@ from pathlib import Path
 STORIES = Path(__file__).resolve().parent.parent / "content" / "stories"
 NUM = {c: i for i, c in enumerate("零一二三四五六七八九十")} | {"两": 2}
 COUNT = re.compile(r"([二两三四五六七八九十])个字[^“”\n。]{0,6}[“‘]([^”’]+)[”’]")
+KNOWS = re.compile(r"记得|听说|听.{1,6}说|说过|告诉|知道|认出|看出来|怎么会|发现")
 CLAIM = re.compile(
     r"[一二两三四五六七八九十]+(?:多)?(?:岁|年|个月|个星期)|半岁|半年"
     r"|开头|上次|当年|以前(?:说|在)|你(?:不是)?说(?:过|我)|跟.{0,6}(?:一样|时候)")
@@ -31,6 +34,8 @@ def check(story_id: str) -> int:
                 print(f"ERROR line {number}: says {m[1]}个字 but “{m[2]}” has {actual}")
         if CLAIM.search(line) and not re.match(r"\w+: ", line):
             print(f"CHECK line {number}: {line[:90]}")
+        if KNOWS.search(line) and not re.match(r"\w+: ", line):
+            print(f"KNOWS line {number}: {line[:140]}")
     return errors
 
 
