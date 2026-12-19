@@ -6,7 +6,7 @@ blurb_en: After a drunken night he only remembers as a dream, she gives up her d
 blurb_zh: 那一夜，他以为只是一个梦。她放弃了最想要的工作，嫁给了他，却告诉他，孩子的爸爸是别人。
 sources:
 names: 安若|Ān Ruò|An Ruo, 乔一|Qiáo Yī|Qiao Yi, 糖糖|Tángtang|Tangtang (their daughter), 陈序|Chén Xù|Chen Xu (their old labmate), 周所长|Zhōu suǒzhǎng|Director Zhou (of the research institute), 杭州|Háng zhōu|Hangzhou, 波士顿|Bōshìdùn|Boston, 苏黎世|Sūlíshì|Zurich, 瑞士|Ruìshì|Switzerland
-keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán jiū suǒ|research institute, 怀孕|huái yùn|to be pregnant, 胎毛笔|tāi máo bǐ|a brush made from a baby's first hair, 亲子鉴定|qīn zǐ jiàn dìng|paternity test, 放射性|fàng shè xìng|radioactive, 春梦|chūn mèng|an erotic dream, 候补|hòu bǔ|waiting list; reserve, 摄像头|shè xiàng tóu|camera, 教|jiāo|to teach, 倒|dào|to pour, 剥|bāo|to peel, 缝|fèng|a crack; a gap
+keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán jiū suǒ|research institute, 怀孕|huái yùn|to be pregnant, 胎毛笔|tāi máo bǐ|a brush made from a baby's first hair, 亲子鉴定|qīn zǐ jiàn dìng|paternity test, 放射性|fàng shè xìng|radioactive, 春梦|chūn mèng|an erotic dream, 月经|yuè jīng|(menstrual) period, 报到|bào dào|to report for work; to check in, 候补|hòu bǔ|waiting list; reserve, 摄像头|shè xiàng tóu|camera, 教|jiāo|to teach, 倒|dào|to pour, 剥|bāo|to peel, 缝|fèng|a crack; a gap
 ---
 
 ## 第一章 幸好是你送我
@@ -83,7 +83,11 @@ keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán
 
 她想，等过几天，他没那么难过了，再告诉他。
 
-可是还没等到那一天，她就发现自己怀孕了。
+可是还没等到那一天，研究所先寄来了一张健康表，让她报到以前填好。前面的问题她填得很快，填到最后一行，笔停住了。
+
+“您是否怀孕，或者可能怀孕？”
+
+她本来想写“否”，可是忽然想起来，这个月，她的月经一直没有来。上个月好像也没有。
 
 她一个人在医院的走廊里坐了一个下午。拿着检查单，看了一遍又一遍，算了一遍又一遍。日子对得上，只有那一个晚上。
 
