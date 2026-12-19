@@ -6,7 +6,7 @@ blurb_en: After a drunken night he only remembers as a dream, she gives up her d
 blurb_zh: 那一夜，他以为只是一个梦。她放弃了最想要的工作，嫁给了他，却告诉他，孩子的爸爸是别人。
 sources:
 names: 安若|Ān Ruò|An Ruo, 乔一|Qiáo Yī|Qiao Yi, 糖糖|Tángtang|Tangtang (their daughter), 陈序|Chén Xù|Chen Xu (their old labmate), 周所长|Zhōu suǒzhǎng|Director Zhou (of the research institute), 杭州|Háng zhōu|Hangzhou, 波士顿|Bōshìdùn|Boston, 苏黎世|Sūlíshì|Zurich, 瑞士|Ruìshì|Switzerland
-keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán jiū suǒ|research institute, 怀孕|huái yùn|to be pregnant, 胎毛笔|tāi máo bǐ|a brush made from a baby's first hair, 亲子鉴定|qīn zǐ jiàn dìng|paternity test, 放射性|fàng shè xìng|radioactive, 春梦|chūn mèng|an erotic dream, 月经|yuè jīng|(menstrual) period, 报到|bào dào|to report for work; to check in, 阁楼|gé lóu|attic, 候补|hòu bǔ|waiting list; reserve, 摄像头|shè xiàng tóu|camera, 教|jiāo|to teach, 倒|dào|to pour, 剥|bāo|to peel, 缝|fèng|a crack; a gap
+keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán jiū suǒ|research institute, 怀孕|huái yùn|to be pregnant, 胎毛笔|tāi máo bǐ|a brush made from a baby's first hair, 亲子鉴定|qīn zǐ jiàn dìng|paternity test, 放射性|fàng shè xìng|radioactive, 春梦|chūn mèng|an erotic dream, 月经|yuè jīng|(menstrual) period, 报到|bào dào|to report for work; to check in, 阁楼|gé lóu|attic, 流氓|liú máng|scoundrel; pervert (said teasingly here), 候补|hòu bǔ|waiting list; reserve, 摄像头|shè xiàng tóu|camera, 教|jiāo|to teach, 倒|dào|to pour, 剥|bāo|to peel, 缝|fèng|a crack; a gap
 ---
 
 ## 第一章 幸好是你送我
@@ -614,6 +614,12 @@ keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán
 “你怎么这么笨啊。”她说。
 
 乔一笑了，把她连人带围巾一起抱住。以前在厨房里，他吓得连奶瓶都掉了，这一次他抱得很紧，怎么也不肯松开。
+
+“说真的，那个梦里好多地方，我都记不清楚了。”他在她耳边小声说，“要不，咱俩再演一遍？”
+
+“你这个流氓！”安若的脸一下子红了，伸手就要打他。
+
+乔一哈哈大笑，抓住她的手，把她脸上的围巾往下拉了拉，低头吻了她。
 
 ＊＊＊
 
