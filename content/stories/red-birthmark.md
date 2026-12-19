@@ -6,7 +6,7 @@ blurb_en: After a drunken night he only remembers as a dream, she gives up her d
 blurb_zh: 那一夜，他以为只是一个梦。她放弃了最想要的工作，嫁给了他，却告诉他，孩子的爸爸是别人。
 sources:
 names: 安若|Ān Ruò|An Ruo, 乔一|Qiáo Yī|Qiao Yi, 糖糖|Tángtang|Tangtang (their daughter), 陈序|Chén Xù|Chen Xu (their old labmate), 周所长|Zhōu suǒzhǎng|Director Zhou (of the research institute), 杭州|Háng zhōu|Hangzhou, 波士顿|Bōshìdùn|Boston, 苏黎世|Sūlíshì|Zurich, 瑞士|Ruìshì|Switzerland
-keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán jiū suǒ|research institute, 怀孕|huái yùn|to be pregnant, 胎毛笔|tāi máo bǐ|a brush made from a baby's first hair, 亲子鉴定|qīn zǐ jiàn dìng|paternity test, 放射性|fàng shè xìng|radioactive, 春梦|chūn mèng|an erotic dream, 月经|yuè jīng|(menstrual) period, 报到|bào dào|to report for work; to check in, 候补|hòu bǔ|waiting list; reserve, 摄像头|shè xiàng tóu|camera, 教|jiāo|to teach, 倒|dào|to pour, 剥|bāo|to peel, 缝|fèng|a crack; a gap
+keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán jiū suǒ|research institute, 怀孕|huái yùn|to be pregnant, 胎毛笔|tāi máo bǐ|a brush made from a baby's first hair, 亲子鉴定|qīn zǐ jiàn dìng|paternity test, 放射性|fàng shè xìng|radioactive, 春梦|chūn mèng|an erotic dream, 月经|yuè jīng|(menstrual) period, 报到|bào dào|to report for work; to check in, 阁楼|gé lóu|attic, 候补|hòu bǔ|waiting list; reserve, 摄像头|shè xiàng tóu|camera, 教|jiāo|to teach, 倒|dào|to pour, 剥|bāo|to peel, 缝|fèng|a crack; a gap
 ---
 
 ## 第一章 幸好是你送我
@@ -509,9 +509,15 @@ keywords: 痣|zhì|mole; birthmark, 博士|bó shì|doctor (PhD), 研究所|yán
 
 ＊＊＊
 
-乔一没有回杭州。他跟研究所请了半年的假，周所长在电话里骂了他半个小时，骂到最后叹了一口气，说，去吧，把人带回来。
+两个人在雪里站了太久，脚都冻麻了，安若才想起来问他：“你住哪家酒店？”
 
-他在糖糖的幼儿园旁边租了一个小公寓，放下箱子，就去了幼儿园门口。
+乔一张了张嘴，发现自己根本没有订酒店。他出门的时候太急，包里只有护照和充电器，还有糖糖掉在机场的那只小手套。
+
+安若看着那只手套，没有说什么，过了一会儿才小声地说：“糖糖四点放学。”
+
+乔一赶紧给周所长打电话请假。周所长骂了他半个小时，骂到最后叹了一口气，说，给你半年，去把人带回来。
+
+有个瑞士老太太愿意把家里的阁楼租给他，房租很便宜，条件是下雪天要帮她扫雪。乔一连阁楼长什么样都没看清，把包一放，就往幼儿园跑。
 
 糖糖背着小书包走出来，一眼就看见了他，眼睛一下子亮了，张嘴就喊：“爸——”
 
