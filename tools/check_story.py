@@ -16,7 +16,7 @@ from pathlib import Path
 STORIES = Path(__file__).resolve().parent.parent / "content" / "stories"
 NUM = {c: i for i, c in enumerate("零一二三四五六七八九十")} | {"两": 2}
 COUNT = re.compile(r"([二两三四五六七八九十])个字[^“”\n。]{0,6}[“‘]([^”’]+)[”’]")
-KNOWS = re.compile(r"记得|听说|听.{1,6}说|说过|告诉|知道|认出|看出来|怎么会|发现")
+KNOWS = re.compile(r"只跟|只有.{1,6}知道|从来没|第一次|记得|听说|听.{1,6}说|说过|告诉|知道|认出|看出来|怎么会|发现")
 CLAIM = re.compile(
     r"[一二两三四五六七八九十]+(?:多)?(?:岁|年|个月|个星期)|半岁|半年"
     r"|开头|上次|当年|以前(?:说|在)|你(?:不是)?说(?:过|我)|跟.{0,6}(?:一样|时候)")
