@@ -6,7 +6,7 @@ blurb_en: Minding her mother's fortune-telling shop, a clever toy designer sees 
 blurb_zh: 替妈妈看店算命的那天，玩具设计师许多多在客人的茶碗里看见了自己，而那个客人，是她最严肃的老板。她随口编了一个唱歌难听、还会送他一只鹅的姑娘，没想到全都成了真的。更麻烦的是，她妈妈根本守不住秘密。
 sources:
 names: 许多多|Xǔ Duōduo|Xu Duoduo, 多多|Duōduo|Duoduo, 韩铮|Hán Zhēng|Han Zheng, 韩总|Hán zǒng|Mr Han (the boss), 阿美|Ā Měi|Amei (a coworker), 韩阿姨|Hán āyí|Auntie Han (Han Zheng's mother), 青岛|Qīngdǎo|Qingdao (a seaside city)
-keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers, 算命|suàn mìng|to tell fortunes, 屏风|píng fēng|folding screen, 茶碗|chá wǎn|tea bowl, 相亲|xiāng qīn|blind date, 毛绒玩具|máo róng wán jù|soft toy, 鹅|é|goose, 默契|mò qì|understanding each other without words, 广场舞|guǎng chǎng wǔ|square dancing (group dancing in public squares), 监控|jiān kòng|security camera, 棉花|mián hua|cotton; stuffing, 鞋带|xié dài|shoelace, 缘分|yuán fèn|fate that brings people together, 按理说|àn lǐ shuō|logically speaking; you would expect that, 姑娘|gū niang|young woman, 教|jiāo|to teach, 背|bèi|back (of the body)
+keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers, 算命|suàn mìng|to tell fortunes, 屏风|píng fēng|folding screen, 茶碗|chá wǎn|tea bowl, 相亲|xiāng qīn|blind date, 毛绒玩具|máo róng wán jù|soft toy, 鹅|é|goose, 样品|yàng pǐn|sample, 免单|miǎn dān|to let a customer off the bill, 广场舞|guǎng chǎng wǔ|square dancing (group dancing in public squares), 监控|jiān kòng|security camera, 棉花|mián hua|cotton; stuffing, 鞋带|xié dài|shoelace, 缘分|yuán fèn|fate that brings people together, 按理说|àn lǐ shuō|logically speaking; you would expect that, 姑娘|gū niang|young woman, 教|jiāo|to teach, 背|bèi|back (of the body)
 ---
 
 ## 第一章 仙姑今天嗓子疼
@@ -117,7 +117,7 @@ keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers
 
 韩铮收拾好东西，走到多多的桌子旁边，放下了一张纸。
 
-“你的鹅，我签字了。”他说，“下个月开始生产。”
+“你的鹅，我签字了。”他说，“先做样品，下个月在我那边的工厂生产。”
 
 “真的？”多多一下子站了起来，“您不是说，它看起来像要跟人打架吗？”
 
@@ -141,7 +141,9 @@ keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers
 
 多多太了解她妈妈了。她妈妈一说“按理说”，后面的话就没有一句是真的。不过她也想好了，去就去，坐五分钟，客客气气地说一声不合适，赌还是她赢。
 
-她穿着绿裙子走进餐厅，找到了三号桌。桌子旁边坐着一个男人，背挺得像一块木板，正在用纸巾把叉子和刀摆成一条直线。
+那天早上，她正好去公司拿了大白鹅的第一个样品，准备带回家再看看哪里要改。鹅有半个人那么高，没有袋子装得下，她只好抱着它去了。
+
+她穿着绿裙子，抱着鹅走进餐厅，找到了三号桌。桌子旁边坐着一个男人，背挺得像一块木板，正在用纸巾把叉子和刀摆成一条直线。
 
 多多的背也跟着直了。
 
@@ -152,6 +154,8 @@ keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers
 “许多多，”他说，“我母亲让我来帮她占位子。”
 
 “我妈让我来拿樱桃。”
+
+服务员看了看他们，又看了看鹅，很周到地搬来了一把椅子，让鹅也坐下了。
 
 两个人一起看了看桌子。桌子上没有樱桃，只有一支玫瑰花，还有一张卡片，上面写着，祝你们相亲愉快。
 
@@ -165,23 +169,23 @@ keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers
 
 ＊＊＊
 
-多多正要说，那咱们吃完饭就散了吧，服务员拿着话筒跑了过来。
+菜刚上来，服务员拿着话筒走了过来。餐厅开业十周年，那天中午请客人玩情侣问答，答对最多的一桌，可以免单。
 
-“三号桌的客人，恭喜你们！”他热情地喊，“我们店十周年，今天举行情侣默契大赛，您二位已经报名了！”
-
-“我们没有报名。”韩铮说。
-
-“报了，”服务员指着后面，“那两位阿姨报的。”
+“三号桌也报名了，”他看了看手里的名单，“是后面那两位阿姨帮你们写的。”
 
 两本菜单举得更高了。
 
-“我们还不是……”多多刚说了一半，看见旁边那一桌的大哥朝他们笑了笑，对他太太说：“看样子才刚认识，不用担心，奖品肯定是咱们的。”
+“我们不参加。”韩铮说。
 
-多多转过头去看韩铮，韩铮也正在看她。她在这家公司干了三年，非常了解他现在的表情。上一次出现这个表情，是有人说他们的小熊卖不过隔壁公司的。
+“我们还不是……”多多也说。
 
-“第一题什么时候开始？”韩铮问。
+“没事没事，刚认识的话，这个是挺难的，”旁边那一桌的大哥笑着安慰他们，“你们看我们玩就行。我跟我太太结婚二十年了，今天这顿饭，我们肯定不用付钱。”
 
-比赛很简单，两个人背对着背，把答案写在白板上。
+多多转过头去看韩铮，韩铮也正在看她。她在他手下干了三年，非常了解他现在的表情。上一次出现这个表情，是有人说他们的小熊卖不过隔壁公司的。
+
+“一共几道题？”韩铮问服务员。
+
+玩法很简单，两个人背对着背，把答案写在白板上。
 
 “第一题，他生气的时候会做什么？”
 
@@ -199,33 +203,39 @@ keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers
 
 全餐厅的人都笑了。多多的脸有点儿热，心里却觉得好像忘了一件什么要紧的事。
 
-他们一题也没有错。那位大哥跟他太太结婚二十年了，输得直擦汗，还为了“她最讨厌哪个亲戚”吵了起来。
+十道题，他们答对了九道。三年里，他们每天坐在同一间办公室，中间只隔着一块玻璃，谁有什么毛病，对方都看在眼里。那位大哥只对了六道，还为了“她最讨厌哪个亲戚”，跟他太太吵了起来。
 
-“最后一题！”服务员喊，“请两组客人各唱一首情歌，大家的掌声来决定！”
+“三号桌赢了！”服务员把话筒递了过来，“按照我们店的规矩，免单以前，要请二位给大家唱一首歌。”
 
 多多的笑停在了脸上。
 
-“我不会唱歌。”她凑到韩铮耳边说。
+“我们可以付钱。”她马上说。
+
+“唱吧唱吧！”那位大哥带头鼓起掌来，“输给你们了，总得让我们听一首！”
+
+“我真的不会唱歌。”多多凑到韩铮耳边说。
 
 “没关系，”韩铮说，“我也只会一首。”
 
-音乐响了起来。多多看了看那位大哥得意的脸，把心一横，拿起了话筒。
+音乐响了起来。全餐厅的人都在看着他们，多多把心一横，拿起了话筒。
 
 她只唱了一句，门外的一只小狗就跟着叫了起来。唱到第二句，又来了两只。她妈妈把菜单整个盖在了头上。
 
 多多正想放下话筒，韩铮站到了她旁边。他唱得也不怎么样，可是他站得笔直，表情跟念财务报告一样，一个字一个字地陪着她往下唱，不管她跑到哪里去，他都跟着去。唱到最后一句，他转过头来看着她，很认真地把那句“我爱你”唱完了。
 
-餐厅里的人笑得趴在了桌子上，掌声把灯都震得抖了两下。
+餐厅里的人都笑得趴在了桌子上，那位大哥鼓掌鼓得最响，说他现在心里舒服多了。
 
 ＊＊＊
 
-奖品有半个人那么高，用红纸包着。服务员把纸打开，里面是一只毛绒玩具，雪白的身子，橙色的嘴，看起来非常生气。
+吃完饭，两个人站在餐厅门口，谁也不提相亲的事，就说起了工作。
 
-是多多的鹅。这是工厂送出来的第一批。
+“这是样品？”韩铮看了看多多怀里的鹅，“嘴的颜色，好像比图上浅。”
 
-“这么大，我怎么坐地铁啊，”多多抱着它，连路都看不见，就顺手往韩铮的怀里一塞，“韩总，送给您了。”
+“我也觉得，早上在车上看了一路。”多多说，“对了，反正也是您的工厂做，您直接拿回去给他们看吧，省得我再寄一次。”
 
-韩铮抱着那只鹅，站在餐厅门口，风把他的头发和鹅的毛都吹得往一边倒。一人一鹅，表情一模一样。
+她把鹅往他怀里一放。
+
+韩铮抱着鹅，海风把他的头发和鹅的毛都吹得往一边倒。一人一鹅，表情一模一样。
 
 多多笑得直不起腰来，笑到一半，停住了。
 
@@ -259,7 +269,7 @@ keywords: 仙姑|xiān gū|a female fortune teller believed to have magic powers
 
 ＊＊＊
 
-四月，鹅卖得特别好，新工厂要给它做一家人，鹅爸爸，鹅妈妈，还有几只小的。多多每个星期三都要过去开会。
+到了四月，鹅开始生产了，公司还想给它做一家人，鹅爸爸，鹅妈妈，还有几只小的。多多每个星期三都要过去开会。
 
 开会的时候，韩铮还是韩铮。他拿着最小的那只鹅，问：“它的人生态度是什么？”
 
