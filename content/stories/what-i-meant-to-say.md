@@ -6,7 +6,7 @@ blurb_en: Xu Lang was sixteen when he decided to tell his best friend he liked h
 blurb_zh: 十六岁那年，徐朗约了最好的朋友方晴，想告诉她一件事，结果她先开了口。八年后，两个人在离家很远的同一座城市读书，她跟男朋友隔着半个地球，总是吵架，而徐朗正在想办法帮他们和好。
 sources:
 names: 徐朗|Xú Lǎng|Xu Lang, 方晴|Fāng Qíng|Fang Qing, 韩磊|Hán Lěi|Han Lei, 许静|Xǔ Jìng|Xu Jing (Xu Lang's ex-girlfriend), 伊琳|Yīlín|Eleni (Fang Qing's Greek classmate), 青岛|Qīngdǎo|Qingdao (a seaside city in eastern China), 爱丁堡|Àidīngbǎo|Edinburgh, 苏格兰|Sūgélán|Scotland, 威克|Wēikè|Wick (a harbour town in the far north of Scotland), 崂山|Láoshān|Laoshan (a mountain by the sea near Qingdao)
-keywords: 异地恋|yì dì liàn|long-distance relationship, 建筑遗产保护|jiàn zhù yí chǎn bǎo hù|architectural conservation (repairing and protecting historic buildings), 海上风电|hǎi shàng fēng diàn|offshore wind power, 风机|fēng jī|wind turbine, 救生站|jiù shēng zhàn|lifeboat station, 救生艇|jiù shēng tǐng|lifeboat, 台阶|tái jiē|steps, 时差|shí chā|time difference, 录取|lù qǔ|to accept (a student), 答辩|dá biàn|to present and defend one's project, 视频|shì pín|video; video call, 户型图|hù xíng tú|floor plan of a flat, 首付|shǒu fù|down payment, 群|qún|group chat, 码头|mǎ tóu|dock; pier, 石灰|shí huī|lime (for walls), 暖气|nuǎn qì|heating; radiator, 民宿|mín sù|guesthouse, 毛巾|máo jīn|towel, 实习|shí xí|internship, 海鸥|hǎi ōu|seagull, 将就|jiāng jiu|to make do, 缓一缓|huǎn yi huǎn|to take a moment to recover, 教|jiāo|to teach, 倒|dào|to pour
+keywords: 异地恋|yì dì liàn|long-distance relationship, 建筑遗产保护|jiàn zhù yí chǎn bǎo hù|architectural conservation (repairing and protecting historic buildings), 海上风电|hǎi shàng fēng diàn|offshore wind power, 风机|fēng jī|wind turbine, 救生站|jiù shēng zhàn|lifeboat station, 救生艇|jiù shēng tǐng|lifeboat, 台阶|tái jiē|steps, 时差|shí chā|time difference, 录取|lù qǔ|to accept (a student), 答辩|dá biàn|to present and defend one's project, 视频|shì pín|video; video call, 户型图|hù xíng tú|floor plan of a flat, 首付|shǒu fù|down payment, 群|qún|group chat, 码头|mǎ tóu|dock; pier, 石灰|shí huī|lime (for walls), 暖气|nuǎn qì|heating; radiator, 民宿|mín sù|guesthouse, 毛巾|máo jīn|towel, 实习|shí xí|internship, 海鸥|hǎi ōu|seagull, 将就|jiāng jiu|to make do, 静电|jìng diàn|static electricity, 缓一缓|huǎn yi huǎn|to take a moment to recover, 教|jiāo|to teach, 倒|dào|to pour
 ---
 
 ## 第一章 她说她先说
@@ -797,17 +797,41 @@ keywords: 异地恋|yì dì liàn|long-distance relationship, 建筑遗产保护
 
 徐朗低头看着她的手，把外套放下了。
 
-她伸手去碰他的脸，摸了摸他嘴唇上裂开的地方。
+＊＊＊
+
+火小了一些，屋子里只剩下一点儿红色的光。
+
+他们面对面坐在床边，谁都没有急着动。方晴伸出手，用手指碰了碰他嘴唇上裂开的地方。
 
 “还疼吗？”
 
 “不疼。”
 
-“这次没有杯子了。”她小声说。
+她就在那里轻轻地亲了一下，又亲了亲他的眼睛。徐朗闭着眼睛，呼吸有点儿乱。他拉过她的手，从手指开始，一直吻到手腕里面，她觉得痒，笑着往回缩，他也笑了，可是没有放开。
 
-徐朗的耳朵一下子红了。他低下头来吻她，比那天晚上慢得多，好像他们有用不完的时间。他的手停在她毛衣的边上，问她，可以吗？她没有回答，自己把毛衣脱了下来。火光照在墙上，她拉着他的手，放在自己的心口上，让他听一听，它跳得有多快。
+“你在想什么？”方晴问。
 
-后来，她躺在他的胳膊上，听着外面的海浪，一下，又一下，跟青岛的一样。
+“我怕我做得不好。”他有点儿不好意思。
+
+“我也怕。”她小声说，“那我们慢一点儿。”
+
+他的手停在她毛衣的边上，抬起眼睛来看她。她点了点头，举起胳膊，让他帮她脱掉。毛衣上有静电，在黑暗里噼啪响了一声，两个人都吓了一跳，又都笑了起来，这一笑，就没有刚才那么紧张了。
+
+他的肩膀让海风吹得很粗，后背却是热的。她的手慢慢地摸过去，摸到一道旧的疤，问他是怎么来的，他说是初二那年爬墙，替她捡风筝的时候划的。她都不记得了，她低下头，吻了吻那个地方。
+
+徐朗把她抱进怀里，让她躺下来，用手垫着她的头。他吻她的脖子，吻她的肩膀，下巴上有一点儿没刮干净的胡子，扎得她缩了一下。他马上停了下来，她却搂住他，又把他拉了回来。
+
+“冷不冷？”他小声问。
+
+“不冷。”方晴说，“你过来一点儿。”
+
+他在她耳边叫她的名字，声音很低。她把脸贴在他的脸上，抱紧了他。窗户外面，浪一下一下地打在石头上，天一直没有全黑。
+
+后来，他用毯子把两个人裹在一起，她躺在他的胳膊上，手指还跟他的握着。
+
+“你明天还要带我去海边吗？”她问。
+
+“去。”徐朗亲了亲她的头发，“睡吧，我不走。”
 
 ## 第十二章 五十块钱
 
