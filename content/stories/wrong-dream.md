@@ -1,6 +1,6 @@
 ---
 title: 梦里来错了人
-title_en: Wrong Person, Right Dream
+title_en: One Drop Before Sleep
 genre: romance
 blurb_en: He Linchuan, the bone doctor who never smiles, buys a potion from a witch so he can meet the woman he loves in his dreams. The person who turns up, sitting in his orange tree, is Ye Zhaozhao, the cheerful herb teacher who says good morning to him every single day. A romance set in an imagined old China with a little magic.
 blurb_zh: 望海城里从来不笑的大夫贺临川，跟山上的女巫买了一瓶药，喝了就能在梦里见到心上人。可是那天晚上，坐在橘子树上等着他的，却是每天早上都来跟他说“早”的同事叶朝朝。
