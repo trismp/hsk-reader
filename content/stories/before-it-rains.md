@@ -6,7 +6,7 @@ blurb_en: Yu Heng, a brilliant and cool-headed doctor, saves a blinded stranger 
 blurb_zh: 虞蘅在河边救了一个眼睛看不见的陌生人，在他看见她的脸以前，她就走了，只留下一封信，让他别找她。他偏要找。他找了她两年，每次都晚一步，可是每到一家客栈，都有一包药在等着他。
 sources:
 names: 虞蘅|Yú Héng|Yu Heng, 阿蘅|Ā Héng|A Heng (Yu Heng's pet name), 苏大夫|Sū dàifu|Doctor Su (the name Yu Heng uses on the road), 虞姑娘|Yú gūniang|Miss Yu, 虞大夫|Yú dàifu|Doctor Yu, 虞老先生|Yú lǎo xiānsheng|old Mr Yu, 虞家|Yú jiā|the Yu family (a great medical family), 虞仲|Yú Zhòng|Yu Zhong (Yu Heng's grandfather), 祁昀|Qí Yún|Qi Yun (the emperor's younger brother), 阿昀|Ā Yún|A Yun (what the emperor calls Qi Yun), 云公子|Yún gōngzǐ|Mr Yun (the name Qi Yun gives), 阿枣|Ā Zǎo|A Zao (a girl in the town), 罗娘子|Luó niángzǐ|Luo Niangzi (a widow who gathers herbs), 卫平|Wèi Píng|Wei Ping (Qi Yun's guard), 梁敬|Liáng Jìng|Liang Jing (the Minister of Works), 梁大人|Liáng dàren|Lord Liang, 梁文修|Liáng Wénxiū|Liang Wenxiu (his son), 青溪镇|Qīngxī Zhèn|Qingxi (a small river town), 祁宁|Qí Níng|Qi Ning, 祁安|Qí Ān|Qi An
-keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince), 陛下|bì xià|Your Majesty, 皇后|huáng hòu|empress, 国公|guó gōng|duke, 工部|gōng bù|the Ministry of Works, 尚书|shàng shū|minister (head of a ministry), 大夫|dài fu|doctor, 石灰|shí huī|quicklime, 把脉|bǎ mài|to take someone's pulse, 脉|mài|pulse, 敷|fū|to apply (medicine to the skin), 煎|jiān|to simmer (herbal medicine), 药材|yào cái|medicinal herbs, 橘皮|jú pí|dried orange peel, 白头翁|bái tóu wēng|Chinese anemone root (a herb for bad stomach sickness), 当归|dāng guī|angelica root, 薄荷|bò he|mint, 掌柜|zhǎng guì|innkeeper; shopkeeper, 客栈|kè zhàn|inn, 当铺|dàng pù|pawnshop, 银子|yín zi|silver; money, 绸|chóu|silk, 奏折|zòu zhé|a written report to the emperor, 圣旨|shèng zhǐ|the emperor's edict, 族老|zú lǎo|family elders, 家主|jiā zhǔ|head of the family, 井|jǐng|a well, 暗沟|àn gōu|underground drain, 手炉|shǒu lú|small hand warmer, 冲喜|chōng xǐ|to hold a wedding hoping it will cure a sick relative, 药箱|yào xiāng|medicine box, 绿豆糕|lǜ dòu gāo|mung bean cake, 尼姑庵|ní gū ān|Buddhist nunnery, 夫君|fū jūn|husband, 暂缺|zàn quē|vacant for now, 偏要|piān yào|to insist on doing something, 御书房|yù shū fáng|the emperor's study, 太监|tài jiàn|palace eunuch, 棚子|péng zi|shed; simple shelter, 倒|dào|to pour; (倒是) actually, 教|jiāo|to teach, 剥|bāo|to peel; to shell, 看火|kān huǒ|to watch a fire
+keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince), 陛下|bì xià|Your Majesty, 皇后|huáng hòu|empress, 国公|guó gōng|duke, 工部|gōng bù|the Ministry of Works, 尚书|shàng shū|minister (head of a ministry), 大夫|dài fu|doctor, 石灰|shí huī|quicklime, 把脉|bǎ mài|to take someone's pulse, 脉|mài|pulse, 敷|fū|to apply (medicine to the skin), 煎|jiān|to simmer (herbal medicine), 药材|yào cái|medicinal herbs, 橘皮|jú pí|dried orange peel, 白头翁|bái tóu wēng|Chinese anemone root (a herb for bad stomach sickness), 当归|dāng guī|angelica root, 薄荷|bò he|mint, 掌柜|zhǎng guì|innkeeper; shopkeeper, 客栈|kè zhàn|inn, 当铺|dàng pù|pawnshop, 银子|yín zi|silver; money, 绸|chóu|silk, 奏折|zòu zhé|a written report to the emperor, 圣旨|shèng zhǐ|the emperor's edict, 族老|zú lǎo|family elders, 家主|jiā zhǔ|head of the family, 井|jǐng|a well, 暗沟|àn gōu|underground drain, 手炉|shǒu lú|small hand warmer, 冲喜|chōng xǐ|to hold a wedding hoping it will cure a sick relative, 药箱|yào xiāng|medicine box, 绿豆糕|lǜ dòu gāo|mung bean cake, 尼姑庵|ní gū ān|Buddhist nunnery, 夫君|fū jūn|husband, 暂缺|zàn quē|vacant for now, 偏要|piān yào|to insist on doing something, 撒|sǎ|to scatter; to spill, 御书房|yù shū fáng|the emperor's study, 太监|tài jiàn|palace eunuch, 棚子|péng zi|shed; simple shelter, 倒|dào|to pour; (倒是) actually, 教|jiāo|to teach, 剥|bāo|to peel; to shell, 看火|kān huǒ|to watch a fire
 ---
 
 ## 第一章 伤好了就走
@@ -145,9 +145,13 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 他从窗户翻进来，看见祁昀眼睛上的布，扑通一声就跪下了。
 
-“都怪属下，那天晚上不该听殿下的，让您一个人留在船上……”
+“属下沿着河找了您十五天。”他的声音在抖，“那天晚上，属下要是没有让他们拖在岸上……”
 
-“是我叫你们分头去看河堤的。小声点儿。”祁昀说。他的声音跟白天完全不一样，又冷又平，“说正事。”
+“他们来了三十多个人，你一个人拖住了一大半。”祁昀说，“剩下的那几个打不过我，就往我眼睛里撒石灰，这个谁都想不到。你的腿怎么了？”
+
+“磕了一下，没事。”
+
+“那就小声点儿。”他的声音跟白天完全不一样，又冷又平，“说正事。”
 
 “上游的河堤，殿下猜得没有错。修河的银子三月就出了京城，账上写得清清楚楚，可是属下沿着河走了六十里，一块新石头都没有看见。水一来，就垮了。”卫平压低了声音，“动手的那些人，是从京城来的。殿下现在不能露面，属下这就接您走。”
 
@@ -303,6 +307,42 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 ＊＊＊
 
+那天晚上，虞蘅多磨了半个时辰的药，等屋里那个人睡沉了，才去了厨房。
+
+罗娘子正好送阿枣回来，两个人的鞋上全是泥。看见桌子上收拾好的药箱，罗娘子的笑停住了。
+
+“什么时候走？”
+
+“今天晚上。”虞蘅把钥匙放在了她的手里，“这个房子，你搬进来住吧，药柜也留给你。你自己挖的药，自己卖，不用再看镇上药铺的脸色了。”
+
+“我？”罗娘子看着那把钥匙，“我认得药，可是我不认得几个字啊。”
+
+“阿枣认得。”
+
+阿枣一句话都没有说，转身跑进了旁边的小屋。等她再出来，怀里抱着一个小包袱，站在门口，站得笔直。
+
+“我收拾好了。”她说。
+
+虞蘅蹲下来，看着她。那个包袱很小，里面大概就是两件衣服，还有那包没有吃完的糖。
+
+“你不能跟我走。”她说，“我过几天就要换一个地方，有时候连住的地方都没有。你才十一岁，你爹娘和弟弟妹妹都在这儿呢。你帮罗娘子看着药铺，工钱还是一样的。”
+
+阿枣低着头，抱着包袱不放，眼泪一滴一滴地掉在上面。
+
+“那我还是你的徒弟吗？”
+
+“是。”虞蘅给她擦了擦脸，“每个月我给你写一封信，教你看一张方子。你要回信，写错的字，我会圈出来。”
+
+“要是错得很多呢？”
+
+“那我就多买点儿墨。”
+
+阿枣吸了吸鼻子，想了很久，把包袱放了下来。
+
+“鸡我也会喂的。”她说。
+
+＊＊＊
+
 祁昀醒来的时候，先听了听厨房。
 
 每天早上，他都是让水声叫醒的。锅里的水咕嘟咕嘟地响，她在旁边走来走去，橘皮的味道跟着热气一起飘过来。今天厨房里很安静。
@@ -377,7 +417,7 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 第一包药，是三个月以后拿到的。
 
-那时候，京城里高兴得最早的那几个人，已经进了大牢。一个是工部的侍郎，两个是管河道的官，都说银子是自己拿的，跟别人没有关系。祁昀不信，可是他们一个字都不肯再多说。
+那时候，京城里高兴得最早的那几个人，已经进了大牢。一个是工部的侍郎，两个是管河道的官，那个侍郎说，修河的银子是他拿的，河边的那些人也是他派去的，跟别人没有关系。另外两个，他说什么，他们就跟着说什么。祁昀不信，可是再问，他就一个字都不肯多说了。
 
 他手下的人打听到，南边有个姓苏的女大夫，治好了一个村子的烂脚病。祁昀连夜赶了过去，到客栈的时候，天刚刚亮。
 
@@ -467,7 +507,9 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 *这会儿应该在疼。*
 
-听说他还有两天就到。罗娘子上个月也托人带了信来，说云公子的人又到镇上去过，给阿枣送了一箱书，什么都没有问。
+听说他还有两天就到。
+
+桌子上还有阿枣的信。阿枣的信总是很长，说云公子的人又到镇上去过，送了一箱书，什么都没有问。说罗娘子的药铺，刚开始大家是看苏大夫的面子才来的，现在隔壁镇的人也来买，因为她的药好用。罗娘子带着她上山认药，药柜上的名字，都是她写的。虞蘅把写错的字一个一个圈出来，这一次，只圈了三个。
 
 有人在敲门。是送信的，披着一身的雨水，信封上是爷爷的字。
 
@@ -749,11 +791,11 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 卫平这天带来的，还有另外一件事。
 
-“梁尚书在城西又买了一座宅子，写的是他小舅子的名字。”他说，“属下算了算，他一年的俸禄，买那座宅子的大门都不够。可是账面上干干净净的，牢里的那三个人，还是咬定了自己拿的，跟梁大人没有关系。”
+“梁尚书在城西又买了一座宅子，写的是他小舅子的名字。”他说，“属下算了算，他一年的俸禄，买那座宅子的大门都不够。可是账面上干干净净的，牢里的那三个人，还是那几句话，跟梁大人没有关系。”
 
 祁昀靠在椅子上，手指一下一下地敲着桌子。
 
-梁敬在工部坐了十一年，见了谁都是笑眯眯的，家里穿旧衣服，逢年过节，还给穷人送米。两年多以前，河边的那些刀是谁派来的，祁昀心里有数，可是知道没有用。河堤让水冲走了，石头在不在，早就没有人说得清。每次发完大水，工部就能再领一次修河的银子。
+梁敬在工部坐了十一年，见了谁都是笑眯眯的，家里穿旧衣服，逢年过节，还给穷人送米。两年多以前，河边的那些人到底是谁派来的，祁昀心里有数，可是有人替他认了，知道也没有用。河堤让水冲走了，石头在不在，早就没有人说得清。每次发完大水，工部就能再领一次修河的银子。
 
 *他挑的都是看不见的地方。水里面，土里面。*
 
@@ -955,7 +997,7 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 有人替她说了。
 
-“老先生，您这张方子，给三岁的孩子吃，是不是多了？”
+“老先生，您这张方子，给三岁的孩子吃，是不是多了？我师父信里写过，五岁以下，只能用三分之一。”
 
 声音脆脆的。老大夫低头一看，是一个十三四岁的小姑娘，背着一个大包袱，脸上都是土，正踮着脚看他手里的药方。
 
@@ -991,7 +1033,7 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 “你们跟她谈。”他对那些人说，“她说好的，就是好的，她说不要的，一斤都不许运进来。军队的马车，也听她的。”
 
-罗娘子拿着那块牌子，手有点儿抖。她挖了二十年的药，从来都是别人说多少钱，就是多少钱。
+罗娘子拿着那块牌子，手有点儿抖。她挖了二十年的药，在镇上也有了自己的药铺，可是京城的这些大药商，刚才连她姓什么都没有问。
 
 “要是我看错了呢？”她小声地问祁昀。
 
@@ -1155,7 +1197,29 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 “画下来了吗？”
 
-“画了，也量了。工部有个管账的老先生，听说了这件事，自己找过来的。他说他孙女就住在那条街上，也病了。”卫平停了停，“他手里，有一本真的账。”
+“画了，也量了。”
+
+祁昀打开抽屉，拿出了一份折子，是去年九月，工部报上来的。最后一句，他已经看过很多遍了。
+
+“臣亲自去看过，一砖一石，都没有问题。”
+
+下面是梁敬自己的名字。
+
+以前每一次出了事，梁敬都说，是那个侍郎背着他干的。可是去年九月，那个侍郎在牢里，已经待了两年了。
+
+“把这份折子，还有这块木头，拿到牢里去，给他看看。”祁昀说。
+
+“要问他什么？”
+
+“什么都不用问。”
+
+卫平到了晚上才回来。
+
+“他看了很久，后来问属下，他家里人现在怎么样了。”他说，“当初梁大人答应过他，只要他把事情都认下来，就照顾他一家老小。属下就告诉他了，他家的房子两年前就卖了，他女儿现在城南，给人洗衣服。”
+
+祁昀没有说话。
+
+“他要了纸和笔，”卫平说，“现在还在写。”
 
 ＊＊＊
 
@@ -1167,15 +1231,15 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 “陛下，臣也是让下面的人骗了……”
 
-没有人替他说话。祁昀把那本账打开，放在木头旁边，然后是河堤的，十一年，十几条河，一本一本地放下去。放到第六本的时候，梁敬脸上的笑没有了。没有了笑，他看起来老了很多。
+“折子上写着，你亲自去看过。”皇帝说。
+
+没有人替他说话。祁昀走过来，手里拿着厚厚的一叠纸，是那个侍郎写的。十一年，十几条河，每一笔银子去了哪里，还有三年前，河边的那三十几个人是谁派去的。他一页一页地放在木头旁边，放到第六页的时候，梁敬脸上的笑没有了。没有了笑，他看起来老了很多。
 
 侍卫把他带出去，经过祁昀的身边，他停了一下。
 
 “殿下以为，就我一个人？”他低低地说，“天底下的河，天底下的沟，有几处的银子是真的到了地方的？从上到下，哪一只手没有伸过？殿下要查，查得完吗？”
 
 “查不完，就慢慢查。”祁昀看着他，声音很冷，“先从你开始。”
-
-牢里的那三个人，听说梁敬倒了，当天夜里就都开了口。河边的那些刀是谁派去的，也说得清清楚楚。
 
 从梁家那几座宅子里搬出来的银子，够南园的人喝十年的粥。沟重新挖开了，这一次，用的是真的砖。
 
@@ -1259,7 +1323,7 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 祁昀老老实实地又去洗了一遍。他换了一件庙里的旧衣服，袖子短了一截。虞蘅站在旁边看着他洗，脸绷得紧紧的。
 
-“喊个人过来就行了，用不着你来抱。”她说，“你是什么身份，自己不知道吗？你要是病了，半个朝廷都要跑来找我。你这几个月都没有好好睡过觉，饭也不按时吃，还往病人堆里跑。你就不能照顾好你自己？”
+“这个病会传人，你不知道吗？”她说，“谁让你去抱他的？你是什么身份，自己不清楚？你要是病了，半个朝廷都要跑来找我。你这几个月都没有好好睡过觉，饭也不按时吃，还往病人堆里跑。你就不能照顾好你自己？”
 
 她很少一口气说这么多的话，说完了，自己也停了一下。
 
