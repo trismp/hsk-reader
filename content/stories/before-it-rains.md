@@ -6,7 +6,7 @@ blurb_en: Yu Heng, a brilliant and cool-headed doctor, saves a blinded stranger 
 blurb_zh: 虞蘅在河边救了一个眼睛看不见的陌生人，在他看见她的脸以前，她就走了，只留下一封信，让他别找她。他偏要找。他找了她两年，每次都晚一步，可是每到一家客栈，都有一包药在等着他。
 sources:
 names: 虞蘅|Yú Héng|Yu Heng, 阿蘅|Ā Héng|A Heng (Yu Heng's pet name), 苏大夫|Sū dàifu|Doctor Su (the name Yu Heng uses on the road), 虞姑娘|Yú gūniang|Miss Yu, 虞大夫|Yú dàifu|Doctor Yu, 虞老先生|Yú lǎo xiānsheng|old Mr Yu, 虞家|Yú jiā|the Yu family (a great medical family), 虞仲|Yú Zhòng|Yu Zhong (Yu Heng's grandfather), 祁昀|Qí Yún|Qi Yun (the emperor's younger brother), 阿昀|Ā Yún|A Yun (what the emperor calls Qi Yun), 云公子|Yún gōngzǐ|Mr Yun (the name Qi Yun gives), 阿枣|Ā Zǎo|A Zao (a girl in the town), 罗娘子|Luó niángzǐ|Luo Niangzi (a widow who gathers herbs), 卫平|Wèi Píng|Wei Ping (Qi Yun's guard), 梁敬|Liáng Jìng|Liang Jing (the Minister of Works), 梁大人|Liáng dàren|Lord Liang, 梁文修|Liáng Wénxiū|Liang Wenxiu (his son), 青溪镇|Qīngxī Zhèn|Qingxi (a small river town), 祁宁|Qí Níng|Qi Ning, 祁安|Qí Ān|Qi An
-keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince), 陛下|bì xià|Your Majesty, 皇后|huáng hòu|empress, 国公|guó gōng|duke, 工部|gōng bù|the Ministry of Works, 尚书|shàng shū|minister (head of a ministry), 大夫|dài fu|doctor, 石灰|shí huī|quicklime, 把脉|bǎ mài|to take someone's pulse, 脉|mài|pulse, 敷|fū|to apply (medicine to the skin), 煎|jiān|to simmer (herbal medicine), 药材|yào cái|medicinal herbs, 橘皮|jú pí|dried orange peel, 白头翁|bái tóu wēng|Chinese anemone root (a herb for bad stomach sickness), 当归|dāng guī|angelica root, 薄荷|bò he|mint, 掌柜|zhǎng guì|innkeeper; shopkeeper, 客栈|kè zhàn|inn, 当铺|dàng pù|pawnshop, 银子|yín zi|silver; money, 绸|chóu|silk, 奏折|zòu zhé|a written report to the emperor, 圣旨|shèng zhǐ|the emperor's edict, 族老|zú lǎo|family elders, 家主|jiā zhǔ|head of the family, 井|jǐng|a well, 暗沟|àn gōu|underground drain, 手炉|shǒu lú|small hand warmer, 冲喜|chōng xǐ|to hold a wedding hoping it will cure a sick relative, 药箱|yào xiāng|medicine box, 绿豆糕|lǜ dòu gāo|mung bean cake, 尼姑庵|ní gū ān|Buddhist nunnery, 夫君|fū jūn|husband, 暂缺|zàn quē|vacant for now, 偏要|piān yào|to insist on doing something, 撒|sǎ|to scatter; to spill, 簸箕|bò ji|a flat bamboo tray, 拧|níng|to wring, 御书房|yù shū fáng|the emperor's study, 太监|tài jiàn|palace eunuch, 棚子|péng zi|shed; simple shelter, 倒|dào|to pour; (倒是) actually, 教|jiāo|to teach, 剥|bāo|to peel; to shell, 看火|kān huǒ|to watch a fire
+keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince), 陛下|bì xià|Your Majesty, 皇后|huáng hòu|empress, 国公|guó gōng|duke, 工部|gōng bù|the Ministry of Works, 尚书|shàng shū|minister (head of a ministry), 大夫|dài fu|doctor, 石灰|shí huī|quicklime, 把脉|bǎ mài|to take someone's pulse, 脉|mài|pulse, 敷|fū|to apply (medicine to the skin), 煎|jiān|to simmer (herbal medicine), 药材|yào cái|medicinal herbs, 橘皮|jú pí|dried orange peel, 白头翁|bái tóu wēng|Chinese anemone root (a herb for bad stomach sickness), 当归|dāng guī|angelica root, 薄荷|bò he|mint, 掌柜|zhǎng guì|innkeeper; shopkeeper, 客栈|kè zhàn|inn, 当铺|dàng pù|pawnshop, 银子|yín zi|silver; money, 绸|chóu|silk, 奏折|zòu zhé|a written report to the emperor, 圣旨|shèng zhǐ|the emperor's edict, 族老|zú lǎo|family elders, 家主|jiā zhǔ|head of the family, 井|jǐng|a well, 暗沟|àn gōu|underground drain, 手炉|shǒu lú|small hand warmer, 冲喜|chōng xǐ|to hold a wedding hoping it will cure a sick relative, 药箱|yào xiāng|medicine box, 绿豆糕|lǜ dòu gāo|mung bean cake, 尼姑庵|ní gū ān|Buddhist nunnery, 夫君|fū jūn|husband, 暂缺|zàn quē|vacant for now, 偏要|piān yào|to insist on doing something, 撒|sǎ|to scatter; to spill, 簸箕|bò ji|a flat bamboo tray, 拧|níng|to wring, 御书房|yù shū fáng|the emperor's study, 太监|tài jiàn|palace eunuch, 棚子|péng zi|shed; simple shelter, 倒|dào|to pour; (倒是) actually, 教|jiāo|to teach, 剥|bāo|to peel; to shell, 看火|kān huǒ|to watch a fire, 狡猾|jiǎo huá|cunning; sly, 眉毛|méi mao|eyebrow, 嘴唇|zuǐ chún|lips, 抿|mǐn|to press (the lips) together, 翘|qiào|to curl up
 ---
 
 ## 第一章 伤好了就走
@@ -17,7 +17,9 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 河水退下去还不到三天，岸上到处都是烂树枝和别人家的门板。虞蘅正蹲在水边洗草药，听见喊声，把手里的那一把洗完，放好了，才走过去。
 
-是个年轻男人，半个身子还在水里，左边肩膀上有一道很深的刀口。他的眼睛闭着，眼皮又红又肿，领子上沾着一层白色的粉。
+是个年轻男人，半个身子还在水里，左边肩膀上有一道很深的刀口。脸上又是泥又是水，还是看得出来，他长得很好看，眉毛又黑又浓，鼻子很高，嘴唇的样子也好看，就是一点儿血色都没有。
+
+虞蘅看了一眼，就去看别的地方。他的眼睛闭着，眼皮又红又肿，领子上沾着一层白色的粉。
 
 虞蘅用手指沾了一点儿，看了看。是石灰。
 
@@ -138,6 +140,12 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 “它们又饿了！”
 
 脚步声咚咚咚地跑远了。
+
+祁昀只好自己猜。她的声音低低的，很少听得出高兴还是不高兴。手指细细的，总是有一点儿凉。她一走近，就有橘皮的味道。
+
+*应该很瘦，不爱笑，眼睛很好看。*
+
+最后这一样，他一点儿根据也没有。
 
 ＊＊＊
 
@@ -273,7 +281,17 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 “差不多。”
 
-“那明天，我请你吃饭。镇上有一家面馆，阿枣说，汤里放了很多胡椒。”他仰着脸，让她把布一圈一圈地绕上去，“苏大夫，你一直一个人住在这儿，不闷吗？”
+“那明天，我请你吃饭。镇上有一家面馆，阿枣说，汤里放了很多胡椒。”他仰着脸，让她把布一圈一圈地绕上去，说着说着，自己先笑了。
+
+他一笑，嘴角就往上翘，左边比右边高一点儿。虞蘅拿着布，看着他的嘴唇，布绕到一半，停在了那里。
+
+*反正他看不见。*
+
+“绕好了？”他问。
+
+“没有。”她赶紧接着绕，“别动。”
+
+“我没动啊。”祁昀老老实实地坐着，“苏大夫，你一直一个人住在这儿，不闷吗？”
 
 “不闷。”
 
@@ -585,7 +603,9 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 声音很低，很规矩，跟京城里所有的大家闺秀说话一个样子，一个字一个字的，好像是量好了才说出来的。祁昀慢慢地抬起头来。
 
-他从来没有见过这张脸。眉毛细细的，眼睛很黑，很安静，正看着他前面的地面。她比他想的要年轻，也比他想的要好看。阿枣这个小丫头，到底还是没有告诉他。
+他从来没有见过这张脸。她的皮肤很白，眉毛细细的，眼睛很黑，很安静，正看着他前面的地面。嘴唇是淡淡的红色，抿得很紧，好像很久没有笑过了。她比他想的要年轻，也比他想的要好看。阿枣这个小丫头，到底还是没有告诉他。
+
+前厅里很安静。祁昀看得太久了，准备好的话，一句也想不起来。
 
 *是不是你？*
 
@@ -645,7 +665,11 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 “我没有惹她，是她先跑的。”
 
-笔尖在纸上停了一下。虞蘅把“当归”的最后一笔写完，吹了吹，把药方递给他。两个人的手指在纸的下面碰到了一起。她松开手，低头去收拾笔。
+笔尖在纸上停了一下。虞蘅把“当归”的最后一笔写完，吹了吹，把药方递给他。两个人的手指在纸的下面碰到了一起。
+
+她抬起头，正好碰上他的眼睛。在青溪镇的时候，这双眼睛又红又肿，后来就一直包着布，她从来没有见过它们好了以后的样子。现在它们离她很近，又黑又亮，里面都是笑，还有一点儿狡猾的光，好像他已经想好了什么主意，就等着她走过来。
+
+虞蘅先转开了脸。她松开手，低头去收拾笔。
 
 *他知道了。他也知道我知道。那么他在等什么？*
 
@@ -909,7 +933,15 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 两个人看着对方，不知道是谁先笑的。这大半年，橘皮，字，肩膀，他说一句，她就挡一句，挡得很稳。只有药房的学生知道，每次殿下走了以后，师姐都要把同一盘药称上三遍。
 
-笑完了，祁昀用手捂住了眼睛。
+虞蘅笑得眼睛都弯了，平时抿得紧紧的嘴唇松开了，整张脸都软了下来。她笑了好一会儿，才看见祁昀早就不笑了，正看着她，看得很认真。
+
+“怎么了？”她问。
+
+“我喜欢看你这样笑。”祁昀说，还是舍不得转开眼睛，“以后我多说几句傻话，你多笑几次，好不好？”
+
+虞蘅的耳朵有点儿热，低下头去看地图。
+
+祁昀也安静下来，用手捂住了眼睛。
 
 “最后那张条子，我看了很多遍。”他说，“我以为你不想让我再找了。”
 
@@ -1603,7 +1635,9 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 “现在我就不可怜了？”他仰起头来看她，夕阳照在他的眼睛里，“我还瘦了两斤呢。”
 
-虞蘅看着他。病人都快走光了，再过几天，这个院子就要空了，他也没有理由每天晚上都来了。
+虞蘅看着他。太阳把他的脸照成了金色的，眉毛还是那么浓，眼睛里全是她。她的眼睛慢慢地往下，看到了他的嘴唇，上面还有一点儿药。
+
+病人都快走光了，再过几天，这个院子就要空了，他也没有理由每天晚上都来了。
 
 她弯下腰，一只手扶着椅子的扶手，吻住了他。
 
