@@ -661,3 +661,6 @@ rt { font: 500 .5em var(--ui-font); color: var(--ink-soft); letter-spacing: 0; }
 .share-card h2 { margin: 0 28px 4px 0; font-size: 18px; }
 .share-note { margin: 0 0 10px; color: var(--ink-soft); font-size: 14px; }
 .share-text { margin: 0 0 12px; padding: 10px 12px; white-space: pre-wrap; font: inherit; font-size: 14px; line-height: 1.5; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); max-height: 50vh; overflow: auto; user-select: text; }
+
+/* what a character is thinking */
+.thought { font-style: italic; }

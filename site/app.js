@@ -480,7 +480,20 @@
     };
     // A quotation is one sentence: a 。 inside “…” ends it only when the quote closes.
     let depth = 0, endedInQuote = false;
-    const html = tokens.map((t) => {
+    // *…* marks what a character is thinking: shown in italics, the stars themselves never are.
+    let thinking = false;
+    const html = tokens.map((raw) => {
+      let t = raw, marks = "";
+      if (typeof t === "string" && t.includes("*")) {
+        const parts = t.split("*");
+        t = parts.join("");
+        const a = currentTokens.length - 1;
+        marks = parts.map((part, k) => {
+          const tag = k ? ((thinking = !thinking) ? `<em class="thought">` : "</em>") : "";
+          return tag + (part ? `<span class="pu" data-a="${a}">${esc(part)}</span>` : "");
+        }).join("");
+        if (!t) return marks;
+      }
       if (typeof t === "string") {
         sentence += t;
         let end = false;
@@ -492,7 +505,7 @@
         if (end) { endedInQuote = false; flush(); }
         const a = currentTokens.length - 1;            // the word just before it
         if (a >= 0) plainAfter[a] = (plainAfter[a] || "") + t;
-        return `<span class="pu" data-a="${a}">${esc(t)}</span>`;
+        return marks || `<span class="pu" data-a="${a}">${esc(t)}</span>`;
       }
       currentTokens.push(t);
       const i = currentTokens.length - 1;
@@ -501,7 +514,7 @@
       return renderToken(t, i);
     }).join("");
     flush();
-    return `<p>${html}</p>`;
+    return `<p>${html}${thinking ? "</em>" : ""}</p>`;
   }
 
   async function renderRead(id, n) {
