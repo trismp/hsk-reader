@@ -6,7 +6,7 @@ blurb_en: Yu Heng, a brilliant and cool-headed doctor, saves a blinded stranger 
 blurb_zh: 虞蘅在河边救了一个眼睛看不见的陌生人，在他看见她的脸以前，她就走了，只留下一封信，让他别找她。他偏要找。他找了她两年，每次都晚一步，可是每到一家客栈，都有一包药在等着他。
 sources:
 names: 虞蘅|Yú Héng|Yu Heng, 阿蘅|Ā Héng|A Heng (Yu Heng's pet name), 苏大夫|Sū dàifu|Doctor Su (the name Yu Heng uses on the road), 虞姑娘|Yú gūniang|Miss Yu, 虞大夫|Yú dàifu|Doctor Yu, 虞老先生|Yú lǎo xiānsheng|old Mr Yu, 虞家|Yú jiā|the Yu family (a great medical family), 虞仲|Yú Zhòng|Yu Zhong (Yu Heng's grandfather), 祁昀|Qí Yún|Qi Yun (the emperor's younger brother), 阿昀|Ā Yún|A Yun (what the emperor calls Qi Yun), 云公子|Yún gōngzǐ|Mr Yun (the name Qi Yun gives), 阿枣|Ā Zǎo|A Zao (a girl in the town), 罗娘子|Luó niángzǐ|Luo Niangzi (a widow who gathers herbs), 卫平|Wèi Píng|Wei Ping (Qi Yun's guard), 梁敬|Liáng Jìng|Liang Jing (the Minister of Works), 梁大人|Liáng dàren|Lord Liang, 梁文修|Liáng Wénxiū|Liang Wenxiu (his son), 青溪镇|Qīngxī Zhèn|Qingxi (a small river town), 祁宁|Qí Níng|Qi Ning, 祁安|Qí Ān|Qi An
-keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince), 陛下|bì xià|Your Majesty, 皇后|huáng hòu|empress, 国公|guó gōng|duke, 工部|gōng bù|the Ministry of Works, 尚书|shàng shū|minister (head of a ministry), 大夫|dài fu|doctor, 石灰|shí huī|quicklime, 把脉|bǎ mài|to take someone's pulse, 脉|mài|pulse, 敷|fū|to apply (medicine to the skin), 煎|jiān|to simmer (herbal medicine), 药材|yào cái|medicinal herbs, 橘皮|jú pí|dried orange peel, 白头翁|bái tóu wēng|Chinese anemone root (a herb for bad stomach sickness), 当归|dāng guī|angelica root, 薄荷|bò he|mint, 掌柜|zhǎng guì|innkeeper; shopkeeper, 客栈|kè zhàn|inn, 当铺|dàng pù|pawnshop, 银子|yín zi|silver; money, 绸|chóu|silk, 奏折|zòu zhé|a written report to the emperor, 圣旨|shèng zhǐ|the emperor's edict, 族老|zú lǎo|family elders, 家主|jiā zhǔ|head of the family, 井|jǐng|a well, 暗沟|àn gōu|underground drain, 手炉|shǒu lú|small hand warmer, 冲喜|chōng xǐ|to hold a wedding hoping it will cure a sick relative, 药箱|yào xiāng|medicine box, 绿豆糕|lǜ dòu gāo|mung bean cake, 尼姑庵|ní gū ān|Buddhist nunnery, 夫君|fū jūn|husband, 暂缺|zàn quē|vacant for now, 偏要|piān yào|to insist on doing something, 撒|sǎ|to scatter; to spill, 御书房|yù shū fáng|the emperor's study, 太监|tài jiàn|palace eunuch, 棚子|péng zi|shed; simple shelter, 倒|dào|to pour; (倒是) actually, 教|jiāo|to teach, 剥|bāo|to peel; to shell, 看火|kān huǒ|to watch a fire
+keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince), 陛下|bì xià|Your Majesty, 皇后|huáng hòu|empress, 国公|guó gōng|duke, 工部|gōng bù|the Ministry of Works, 尚书|shàng shū|minister (head of a ministry), 大夫|dài fu|doctor, 石灰|shí huī|quicklime, 把脉|bǎ mài|to take someone's pulse, 脉|mài|pulse, 敷|fū|to apply (medicine to the skin), 煎|jiān|to simmer (herbal medicine), 药材|yào cái|medicinal herbs, 橘皮|jú pí|dried orange peel, 白头翁|bái tóu wēng|Chinese anemone root (a herb for bad stomach sickness), 当归|dāng guī|angelica root, 薄荷|bò he|mint, 掌柜|zhǎng guì|innkeeper; shopkeeper, 客栈|kè zhàn|inn, 当铺|dàng pù|pawnshop, 银子|yín zi|silver; money, 绸|chóu|silk, 奏折|zòu zhé|a written report to the emperor, 圣旨|shèng zhǐ|the emperor's edict, 族老|zú lǎo|family elders, 家主|jiā zhǔ|head of the family, 井|jǐng|a well, 暗沟|àn gōu|underground drain, 手炉|shǒu lú|small hand warmer, 冲喜|chōng xǐ|to hold a wedding hoping it will cure a sick relative, 药箱|yào xiāng|medicine box, 绿豆糕|lǜ dòu gāo|mung bean cake, 尼姑庵|ní gū ān|Buddhist nunnery, 夫君|fū jūn|husband, 暂缺|zàn quē|vacant for now, 偏要|piān yào|to insist on doing something, 撒|sǎ|to scatter; to spill, 簸箕|bò ji|a flat bamboo tray, 拧|níng|to wring, 御书房|yù shū fáng|the emperor's study, 太监|tài jiàn|palace eunuch, 棚子|péng zi|shed; simple shelter, 倒|dào|to pour; (倒是) actually, 教|jiāo|to teach, 剥|bāo|to peel; to shell, 看火|kān huǒ|to watch a fire
 ---
 
 ## 第一章 伤好了就走
@@ -145,9 +145,13 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 他从窗户翻进来，看见祁昀眼睛上的布，扑通一声就跪下了。
 
-“属下沿着河找了您十五天。”他的声音在抖，“那天晚上，属下要是没有让他们拖在岸上……”
+“属下沿着河找了您十五天。”他的声音在抖，“那天晚上，属下要是没有让岸上的那二十几个人拖住……”
 
-“他们来了三十多个人，你一个人拖住了一大半。”祁昀说，“剩下的那几个打不过我，就往我眼睛里撒石灰，这个谁都想不到。你的腿怎么了？”
+“不怪你。船上的那十几个，都已经躺下了。”祁昀说，“我想留一个活口，问问是谁派来的，没想到他袖子里藏着石灰。后面还躲着一个，给了我一刀。”
+
+“那两个人呢？”
+
+“我听着声音，都踢到河里去了。”他说得很平常，“后来又有人上船，我看不见，只好先跳了。你的腿怎么了？”
 
 “磕了一下，没事。”
 
@@ -997,7 +1001,7 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 
 有人替她说了。
 
-“老先生，您这张方子，给三岁的孩子吃，是不是多了？我师父信里写过，五岁以下，只能用三分之一。”
+“老先生，您这张方子，给八个月的孩子吃，是不是多了？我师父教过，没满周岁的，只能用三分之一。”
 
 声音脆脆的。老大夫低头一看，是一个十三四岁的小姑娘，背着一个大包袱，脸上都是土，正踮着脚看他手里的药方。
 
@@ -1442,6 +1446,90 @@ keywords: 殿下|diàn xià|Your Highness, 本王|běn wáng|I (used by a prince
 “那你趴着。”
 
 她真的在床边趴了下来，脸压着他的手，没过多久，呼吸就变得又长又慢。祁昀的那只手麻了一夜，他也没有动。
+
+＊＊＊
+
+烧退了以后，祁昀好得很快，至少虞蘅是这么觉得的。
+
+中午，她把饭送了进去。祁昀靠在枕头上，伸手去拿勺子，拿起来了，手又掉了下去，勺子当的一声，落在碗里。
+
+“没力气。”他说。
+
+虞蘅看了看他，坐下来，把三根手指放在了他的手腕上。脉很稳，稳得可以去爬山。
+
+祁昀看着她，眼睛一眨一眨的，不说话。
+
+*昨天半夜，是谁自己起来喝了三杯水的？*
+
+她把勺子拿了起来，舀了一勺饭，送到他的嘴边。
+
+“张嘴。”
+
+那天中午，祁昀吃了两碗。
+
+＊＊＊
+
+躺了三天，祁昀觉得自己身上都有味道了。他让人打了一盆热水进来，放在床边的架子上，就叫人出去了。
+
+他是真的想好好洗一洗的。他脱了上衣，把布放在水里浸湿了，拧干，擦了擦脖子，又擦了擦胳膊。
+
+院子里有人走了过来。左脚重一点儿，右脚轻一点儿，走到他的门外，停住了，然后是簸箕放在地上的声音。她来挑药材了。
+
+祁昀拿着布，看了看门，又看了看那盆水。
+
+*有点儿可惜，水还是热的。*
+
+他伸出一根手指，把盆推了下去。
+
+＊＊＊
+
+屋里咣当一声，虞蘅扔下手里的药材就跑了进去，连门都忘了敲。
+
+盆扣在地上，水流得到处都是。祁昀坐在床边，没有穿上衣，头发湿了几缕，贴在脖子上，水顺着他的胸口往下流。
+
+“手滑了。”他说。
+
+虞蘅站在那儿，忘了自己是来干什么的。
+
+她是大夫，这样的病人，她看过几百个，他肩膀上的伤，还是她自己缝的。
+
+*那时候他是病人。*
+
+*现在也是病人。*
+
+没有用，她的脸已经烧起来了，从脸一直烧到了脖子。
+
+“我去叫卫平。”她转身就走。
+
+“他不在。”祁昀在后面说，声音听起来很虚弱，“后背我自己够不着，你帮我擦一下，行不行？”
+
+虞蘅在门口站了一会儿，出去了。再回来的时候，她端着一盆新的热水，往架子上一放，眼睛看着墙。
+
+“转过去。”
+
+他马上转了过去。她拧了布，在他的后背上擦了起来，又快又用力。
+
+“虞大夫，”祁昀让她擦得坐都坐不稳，“你擦桌子呢？”
+
+她的手停了停，慢了下来。
+
+屋子里安静了，只有水滴在盆里的声音。布是热的，她的手指是凉的，有时候碰到他的皮肤，马上就躲开了。平时话那么多的一个人，这会儿一句都没有了。她从后面看见，他的耳朵一点儿一点儿地红了。
+
+她把布又洗了一遍，塞到他的手里。
+
+“前面你自己来。”
+
+说完，她拿着地上的那个空盆，快步走了出去，走到院子中间，才想起来，药材还在他的门口。
+
+阿枣正蹲在井边洗碗，卫平站在旁边。
+
+“殿下的病好点儿了吗？”阿枣问，“我听师父说，他连勺子都拿不动。”
+
+“嗯。”卫平一脸严肃地说，“今天早上，天还没亮，殿下就起来练剑了，练了半个时辰。”
+
+虞蘅抱着那个空盆，站住了。
+
+她回头看了看那扇门，看了好一会儿，走过去，在门口蹲下来，接着挑她的药材。挑着挑着，她低下头，笑了。
 
 ＊＊＊
 
