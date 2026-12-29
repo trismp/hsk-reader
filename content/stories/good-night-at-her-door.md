@@ -6,7 +6,7 @@ blurb_en: Liang Xi designs the dresses every noble lady wants, and Ji Huaishan w
 blurb_zh: 梁家做衣裳，纪家织绸子，谁都说这是一门好亲事。成亲那天晚上，纪怀山客客气气地告诉梁溪，他能给她敬重，给不了情分。从那以后，他每天晚上把她送到房门口，说一句夫人早些歇息，再回书房去睡。后来，宫里的贵妃穿了梁溪做的衣裳，病了。
 sources:
 names: 纪怀山|Jì Huáishān|Ji Huaishan, 怀山|Huáishān|Huaishan, 纪老爷|Jì lǎoye|Master Ji (Huaishan's father), 纪夫人|Jì fūrén|Madam Ji (Huaishan's mother), 纪少夫人|Jì shào fūrén|young Madam Ji (Liang Xi), 纪公子|Jì gōngzǐ|young Mr Ji, 纪家|Jì jiā|the Ji family, 梁溪|Liáng Xī|Liang Xi, 阿溪|Ā Xī|A Xi (Liang Xi's pet name), 梁姑娘|Liáng gūniang|Miss Liang, 梁老爷|Liáng lǎoye|Master Liang (Liang Xi's father), 梁夫人|Liáng fūrén|Madam Liang (Liang Xi's mother), 梁家|Liáng jiā|the Liang family, 沈静姝|Shěn Jìngshū|Shen Jingshu, 静姝|Jìngshū|Jingshu, 沈姑娘|Shěn gūniang|Miss Shen, 沈家|Shěn jiā|the Shen family, 孟川|Mèng Chuān|Meng Chuan, 孟公子|Mèng gōngzǐ|young Mr Meng, 孟夫人|Mèng fūrén|Madam Meng, 孟家|Mèng jiā|the Meng family, 温贵妃|Wēn guìfēi|Noble Consort Wen, 周夫人|Zhōu fūrén|Madam Zhou, 青禾|Qīnghé|Qinghe (Liang Xi's maid), 春杏|Chūnxìng|Chunxing (a palace maid), 孙掌柜|Sūn zhǎngguì|Sun (the manager of the Liang shop), 陈师傅|Chén shīfu|Master Chen (a tailor), 秦嫂|Qín sǎo|Mrs Qin (a weaver), 安国公府|Ānguó gōng fǔ|the house of the Duke of Anguo, 临州|Línzhōu|Linzhou (a city in the south), 大理寺|Dàlǐ sì|the Court of Justice, 绵绵|Miánmian|Mianmian (their little daughter)
-keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go to bed, 绸子|chóu zi|silk cloth, 织|zhī|to weave, 织工|zhī gōng|weaver, 织房|zhī fáng|weaving workshop, 织机|zhī jī|loom, 梭子|suō zi|shuttle (it carries the thread across the loom), 匹|pǐ|bolt (of cloth), 衣裳|yī shang|clothes, 绣|xiù|to embroider, 针线|zhēn xiàn|needlework, 嫁衣|jià yī|wedding dress, 夫人|fū rén|madam; wife (formal), 官人|guān rén|husband (a polite old form of address), 情分|qíng fèn|love; affection, 敬重|jìng zhòng|respect, 提亲|tí qīn|to propose marriage to a family, 成亲|chéng qīn|to get married, 掌柜|zhǎng guì|shop manager, 书房|shū fáng|study, 睫毛|jié máo|eyelashes, 量|liáng|to measure, 软尺|ruǎn chǐ|tape measure, 手帕|shǒu pà|handkerchief, 姝|shū|beautiful (used in women's names), 湖绿|hú lǜ|lake green, 请帖|qǐng tiě|invitation card, 寿宴|shòu yàn|birthday banquet for an old person, 生辰|shēng chén|birthday (formal), 贵妃|guì fēi|noble consort (a high-ranking wife of the emperor), 娘娘|niáng niang|Your Highness (to an emperor's wife), 陛下|bì xià|Your Majesty, 朕|zhèn|I (used only by the emperor), 草民|cǎo mín|I (a common man speaking to the emperor), 民女|mín nǚ|I (a common woman speaking to the emperor), 太监|tài jiàn|palace eunuch, 太医|tài yī|palace physician, 红疹|hóng zhěn|red rash, 水泡|shuǐ pào|blister, 漆|qī|lacquer; to lacquer, 漆箱|qī xiāng|lacquered chest, 漆匠|qī jiàng|lacquer maker, 连累|lián lěi|to drag someone into trouble, 和离书|hé lí shū|divorce agreement that both husband and wife accept, 契书|qì shū|deed; contract, 棉衣|mián yī|padded winter coat, 岳父|yuè fù|father-in-law (wife's father), 马车|mǎ chē|carriage, 有喜|yǒu xǐ|to be pregnant (old polite expression), 喜脉|xǐ mài|a pulse that shows pregnancy, 掀开|xiān kāi|to lift open, 倒|dào|to pour, 椅子倒在地上|yǐ zi dǎo zài dì shang|the chair fell over, 教|jiāo|to teach, 穿着|chuān zhe|wearing, 点着灯|diǎn zhe dēng|a lamp is lit, 低下头|dī xià tóu|to lower one's head, 伸出手|shēn chū shǒu|to hold out a hand, 转过身|zhuǎn guò shēn|to turn around, 国公府|guó gōng fǔ|the duke's house, 清清楚楚|qīng qīng chǔ chǔ|very clearly, 搅|jiǎo|to stir, 闷闷的|mèn mèn de|muffled (of a voice), 挽起|wǎn qǐ|to roll up (sleeves), 茧|jiǎn|callus (hard skin on the hand), 帘子|lián zi|curtain
+keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go to bed, 绸子|chóu zi|silk cloth, 织|zhī|to weave, 织工|zhī gōng|weaver, 织房|zhī fáng|weaving workshop, 织机|zhī jī|loom, 梭子|suō zi|shuttle (it carries the thread across the loom), 匹|pǐ|bolt (of cloth), 衣裳|yī shang|clothes, 绣|xiù|to embroider, 针线|zhēn xiàn|needlework, 嫁衣|jià yī|wedding dress, 夫人|fū rén|madam; wife (formal), 官人|guān rén|husband (a polite old form of address), 情分|qíng fèn|love; affection, 敬重|jìng zhòng|respect, 提亲|tí qīn|to propose marriage to a family, 成亲|chéng qīn|to get married, 掌柜|zhǎng guì|shop manager, 书房|shū fáng|study, 睫毛|jié máo|eyelashes, 量|liáng|to measure, 软尺|ruǎn chǐ|tape measure, 手帕|shǒu pà|handkerchief, 姝|shū|beautiful (used in women's names), 湖绿|hú lǜ|lake green, 请帖|qǐng tiě|invitation card, 寿宴|shòu yàn|birthday banquet for an old person, 生辰|shēng chén|birthday (formal), 贵妃|guì fēi|noble consort (a high-ranking wife of the emperor), 娘娘|niáng niang|Your Highness (to an emperor's wife), 陛下|bì xià|Your Majesty, 朕|zhèn|I (used only by the emperor), 草民|cǎo mín|I (a common man speaking to the emperor), 民女|mín nǚ|I (a common woman speaking to the emperor), 太监|tài jiàn|palace eunuch, 太医|tài yī|palace physician, 红疹|hóng zhěn|red rash, 水泡|shuǐ pào|blister, 漆|qī|lacquer; to lacquer, 漆箱|qī xiāng|lacquered chest, 漆匠|qī jiàng|lacquer maker, 连累|lián lěi|to drag someone into trouble, 和离书|hé lí shū|divorce agreement that both husband and wife accept, 契书|qì shū|deed; contract, 棉衣|mián yī|padded winter coat, 岳父|yuè fù|father-in-law (wife's father), 马车|mǎ chē|carriage, 有喜|yǒu xǐ|to be pregnant (old polite expression), 喜脉|xǐ mài|a pulse that shows pregnancy, 倒|dào|to pour, 椅子倒在地上|yǐ zi dǎo zài dì shang|the chair fell over, 教|jiāo|to teach, 穿着|chuān zhe|wearing, 点着灯|diǎn zhe dēng|a lamp is lit, 低下头|dī xià tóu|to lower one's head, 伸出手|shēn chū shǒu|to hold out a hand, 转过身|zhuǎn guò shēn|to turn around, 国公府|guó gōng fǔ|the duke's house, 清清楚楚|qīng qīng chǔ chǔ|very clearly, 搅|jiǎo|to stir, 挽起|wǎn qǐ|to roll up (sleeves), 茧|jiǎn|callus (hard skin on the hand), 帘子|lián zi|curtain
 ---
 
 ## 第一章 应该的
@@ -47,7 +47,7 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 纪怀山把茶杯放下了。
 
-“我心里有过一个人。她早就成亲了，日子过得很好，我跟她也没有过什么。”他说得很慢，每一句都像是先想好了的，“夫人进了这个门，该有的敬重，该有的体面，一样都不会少。只是情分上的事，我怕是给不了，也不想骗你。”
+“我心里有过一个人，放了很多年。她早就成亲了，日子过得很好，我跟她也没有过什么。”他说得很慢，每一句都像是先想好了的，“夫人进了这个门，该有的敬重，该有的体面，一样都不会少。只是情分上的事，我怕是给不了，也不想骗你。”
 
 红蜡烛烧得很亮，偶尔响一声。
 
@@ -57,7 +57,7 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 他好像在等她往下说。她想了想，心里真正放不下的，也只有一件事。
 
-“铺子那边，我还是每天都去。”
+“梁家的铺子那边，我还是每天都去。”
 
 “应该的。”
 
@@ -405,7 +405,9 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 有一天晚上下着小雨，他又坐了很久。
 
-“官人，”梁溪放下笔，“你不用为了我这样的。”
+梁溪放下笔，给他换了一杯热茶。
+
+“这几天，多谢官人陪着我。”她说，“其实，你不用特意为了我这样的。”
 
 “哪样？”
 
@@ -527,7 +529,13 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 小丫头进来收了碗，又出去了。屋子里只剩下他们两个人。
 
-“见到她，”梁溪说，“你心里会不会难受？”
+“你们很多年没见了吧？”梁溪问。
+
+“嗯，有好多年了。”
+
+她点点头，用手指把请帖的边慢慢地理平了，过了一会儿才又开口。
+
+“那……见到她，你心里会不会难受？”
 
 纪怀山抬起头来。
 
@@ -537,7 +545,9 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “你都知道了。”过了一会儿，他说。
 
-“是听一位客人说的，她不知道我们成亲了。”梁溪把请帖合起来，放回了他的手边，“官人别多想，我就是问问。你要是不想去，就说我病了。”
+梁溪把请帖合起来，放回了他的手边。
+
+“官人别多想，我就是问问。你要是不想去，就说我病了。”
 
 纪怀山的脸一点儿一点儿地热了起来。成亲那天，他说自己心里有过一个人，说得那么坦白，还觉得自己做了一件正派的事。他没有想过，她听了那句话以后，还要自己一个人去猜，还要坐在这里，替他想一个不去的办法。
 
@@ -595,11 +605,19 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 后半个晚上，他就没有怎么说过话，现在也没有。
 
-“官人，”她说，“你不用在我面前忍着的。”
+走到路口，该往左边转了，他还是提着灯一直往前走。
+
+“官人，”她轻轻地叫住他，“走过了。”
+
+纪怀山停下来，看了看路，又走了回来，还是没有说话。
+
+*他连回家的路都忘了。*
+
+“官人今天，心里不好受吧？”她说，“你不用在我面前忍着的。”
 
 纪怀山转过头来。
 
-“难受就难受，没关系的。”她看着前面的路，声音很温柔，“那么多年没见，换了谁都一样。你不想说话就不说，我陪你慢慢走。”
+“难受就难受，没关系的。”她看着前面的路，声音很温柔，“那么多年没见，换了谁都一样。你要是想说说话，我听着。”
 
 纪怀山站住了。
 
@@ -739,9 +757,11 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “早点儿回去歇着吧。”纪怀山走到门口，替她把门打开，“织房的事，你别担心。”
 
-梁溪一个人走回了自己的屋子。
+梁溪一个人往回走，走到院子中间，回头看了一眼。书房的灯还亮着，那张和离书还在他的袖子里。
 
 *他答应过要敬重我，所以不好意思签。*
+
+她在风里站了一会儿。父亲的棉衣还没有做，她转过身，快步往自己的屋子走去。
 
 ＊＊＊
 
@@ -921,11 +941,19 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 她把头靠在车壁上，想了一会儿，又坐直了。
 
-“那就试给他们看。拿一块没染过的白绸，剪成两半，一半留在家里，一半送进宫，让春杏在箱子里放一个晚上。然后我一只胳膊绑一块，要真是箱子的事，过两天一看就知道了。”
+“那就试给他们看。”梁溪说，“拿一块没染过的白绸，剪成两半，一半留在家里，一半送进宫，让春杏在箱子里放一个晚上。然后我自己来试，一只胳膊绑一块，要真是箱子的事，过两天一看就知道了。”
 
-纪怀山看着她。她的脸瘦了一圈，可是说起这件事，眼睛又亮了起来。
+“别的都行，你来试不行。”纪怀山说。
 
-“好。”他说，“白绸我来准备。”
+“那总不能让别人替我受这个罪吧？”
+
+“你还要去看你父亲，不能再病倒了。”他说，“我去织房问问，看有没有人愿意，多给些工钱。”
+
+梁溪想了想，点了点头。
+
+“那你要跟人家说清楚，会起疹子的，很痒。不愿意就算了，千万别勉强。”
+
+“好。”他说，“白绸也我来准备。”
 
 ＊＊＊
 
@@ -937,9 +965,9 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “到了，织房里有人在试了。”纪怀山说，“后天就能知道。”
 
-“不是说好了我来试吗？”
+“真的有人愿意？你都跟他说清楚了？”
 
-“你天天两头跑，要是再起一身疹子，你父亲母亲怎么办？”他给她倒了一杯热茶，“那个人皮厚，是他自己愿意的。”
+“说清楚了。”他给她倒了一杯热茶，“那个人皮厚，是他自己愿意的。”
 
 梁溪拿着茶杯，心里很过意不去。
 
@@ -947,21 +975,21 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “好，”纪怀山说，“我一定告诉他。”
 
-那两天，他吃饭的时候一直用左手拿勺子。梁溪问他怎么了，他说手腕又疼了。
+那两天，他吃饭的时候，左手一直放在桌子下面，碗也不端。梁溪问他怎么了，他说手腕又疼了。
 
 ＊＊＊
 
 第三天早上，纪怀山坐在书房里，把两只袖子都拉了起来。
 
-左边的胳膊上绑着一块白绸，解开，皮肤好好的，什么都没有。
+右边的胳膊上绑着一块白绸，解开，皮肤好好的，什么都没有。
 
-右边的胳膊上也绑着一块白绸。他刚解开一半，门就开了。
+左边的胳膊上也绑着一块白绸。他刚解开一半，门就开了。
 
 “那个织工怎么样了？你问过他没有？他……”
 
 梁溪站在门口，话说了一半。
 
-他的右胳膊从手腕到手肘，全都红了，肿得很高，上面一排一排的，都是小水泡。
+他的左胳膊，从手腕上面到手肘，全都红了，肿得很高，上面一排一排的，都是小水泡。
 
 “你先别过来，”纪怀山马上把那块绸子包进油纸里，“别沾到你身上。”
 
@@ -983,11 +1011,11 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 纪怀山没有回答。
 
-“你为什么不告诉我？”她手里的药又挑多了，涂得到处都是，“我问你怎么用左手吃饭，你还骗我说手腕疼。你是靠手吃饭的人，这双手要是坏了怎么办？你怎么能……”
+“你为什么不告诉我？”她手里的药又挑多了，涂得到处都是，“我问你怎么不端碗，你还骗我说手腕疼。你是靠手吃饭的人，这双手要是坏了怎么办？你怎么能……”
 
 她说不下去了，低着头，睫毛上湿湿的。
 
-“告诉你，你肯定不让我试。”纪怀山的声音很轻，“没事的，上次也就半个月，一点儿印子都没留下。不疼，就是有点儿痒。”
+“告诉你，你肯定不让我试。”纪怀山的声音很轻，“我特意绑在左边了，也没碰到手。没事的，上次也就半个月，一点儿印子都没留下。不疼，就是有点儿痒。”
 
 “你别说话。”
 
@@ -1011,23 +1039,19 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “还有春杏的手呢，”温贵妃说，“那件衣裳，她可没有穿过。陛下，这三天，我的衣裳没有再往箱子里放，昨天和今天，身上都没有起新的。”
 
-皇帝没有说话。他站起来，走到漆箱的前面，一只手掀开了盖子，另外一只手就往里面伸。
+皇帝看了看那只漆箱，又看向站在最后面的老太医。
 
-“陛下！”
+“你去看看。”
 
-站在最后面的老太医扑通一声跪了下去，声音都变了。
+老太医走上前来，先看了纪怀山的两条胳膊。春杏从贵妃的身后走出来，把手也伸给他看，他一根手指一根手指地看完了，才走到漆箱旁边，跪下来，打开了盖子。他用一块布包着手，在箱子的里面摸了摸，又低下头闻了闻，脸色就变了。
 
-“陛下，碰不得！”
-
-皇帝的手停在了箱子上面。老太医跪着往前挪了几步，低下头，在箱子边上闻了闻，脸色就变了。
-
-“是漆，里面还没有干。”他说，“臣一直在找娘娘碰了什么东西，盖的，枕的，屋里点的香，全都查过了，就是没有查到它。臣问过，那几天屋子里有什么是新的，都说只有那件衣裳。”
+“陛下，是漆，里面还没有干。”他说，“娘娘，春杏，还有纪公子，起的都是同一种疹子，就是让它咬的。臣一直在找娘娘碰了什么东西，盖的，枕的，屋里点的香，全都查过了，就是没有查到它。臣问过，那几天屋子里有什么是新的，都说只有那件衣裳。”
 
 “他们没有说错，”温贵妃轻轻地说，“我也只想到穿的和用的。一只放衣裳的箱子，谁会想到它呢？”
 
 “那件衣裳在里面放了一夜，沾上了漆，娘娘穿在身上，才起了疹子。”老太医转过身，向梁溪低下了头，“老夫说是衣裳，只说对了一半。梁姑娘，让你父亲受苦了。”
 
-皇帝慢慢地收回了手。
+皇帝好一会儿没有说话。
 
 “漆匠呢？”他说，“去把人叫来。”
 
@@ -1085,9 +1109,11 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “可是有几句话，我还是要说。”梁老爷很客气，声音却没有软，“你们成亲的时候，我和你父亲都觉得，绸子配衣裳，再合适不过了。我在里面坐了快十天，没有事情做，想来想去，觉得我们两个老头子，都想错了。我女儿不能拿来做生意。你们纪家有两百个织工，有难处，我明白。你要是觉得为难，就把那张纸签了，我接她回家，往后两家还是好朋友。你不用觉得对不起她。”
 
-纪怀山手里的茶杯放下了。
+纪怀山一下子站了起来，茶杯都碰倒了，水顺着桌子往下流。他的脸全白了，张了张嘴，没有说出话来，然后膝盖一弯，在梁老爷的面前跪了下去。
 
-他站了起来，好像要说话，又没有说出来，脸都白了。梁老爷做了几十年的生意，见过他谈几千匹绸子的买卖，从来没有见过他这个样子。
+“你这是干什么？快起来。”梁老爷吓了一跳，伸手去扶他。几千匹绸子的买卖，梁老爷都见他谈过，从来没有见过他这个样子。
+
+纪怀山不肯起来。
 
 “岳父，我不想和离，”他说，“您别接她走。”
 
@@ -1097,7 +1123,7 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 屋子里很安静。门口的帘子后面，梁夫人端着一盘切好的梨，已经站了一会儿了，正在用袖子擦眼睛。
 
-梁老爷看了他很久，伸手把他面前那杯凉了的茶倒掉，重新给他倒了一杯热的。
+梁老爷看了他很久，弯下腰，把他扶了起来，又把倒了的茶杯放好，重新给他倒了一杯热的。
 
 “这些话，你跟她说过没有？”
 
@@ -1113,7 +1139,7 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “母亲，我知道的。”梁溪说。
 
-“你不知道，”纪夫人的眼泪掉了下来，“那天晚上我后悔得一夜没睡。明天我去你家，跟你母亲当面说。”
+“你不知道，”纪夫人的眼泪掉了下来，“那天晚上我后悔得一夜没睡。”
 
 纪老爷咳了一声，把一个扁扁的木盒塞到了儿子的手里。
 
@@ -1121,7 +1147,7 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 ＊＊＊
 
-屋子里点着灯。青禾放下热水，看了看他们两个，悄悄地出去了，把门也带上了。
+屋子里点着灯。青禾放下热水，看了看他们两个，悄悄地出去了，轻轻地关上了门。
 
 两个人坐在桌子的两边，跟成亲那天一样。
 
@@ -1165,7 +1191,11 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “你说。”
 
-“我心里有一个人，”纪怀山说，“她就坐在我对面。”
+“我心里有一个人。”纪怀山看着她，说得很慢，“我也说不清她是哪一天住进来的，等我发现的时候，整颗心都已经是她的了，想要也要不回来。白天在织房，我织着绸子，想的是她。晚上回到家，她就坐在我旁边，我还是想她，怎么想都不够。”
+
+他的声音有点儿抖，停了一下，才把后面的话说完。
+
+“这个人，现在就坐在我对面。”
 
 灯花响了一声。梁溪看着他，眼泪一下子就满了。
 
@@ -1184,8 +1214,6 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 “我知道。”她轻轻地说。
 
 两个人都笑了，笑完了，眼睛都有点儿红。
-
-＊＊＊
 
 “还有一件事，”梁溪说，“你书房的柜子最下面，有一块手帕。我找册子的时候看见的，我没有乱翻。”
 
@@ -1267,23 +1295,35 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “以前每天都叫夫人，”他说，“我想多叫几声。”
 
-她把脸藏到了他的脖子旁边，声音闷闷的。
+他低下头，用鼻子碰了碰她的额头，“你也叫叫我的名字。”
 
-“怀山。”
+梁溪刚要开口，就想起了昨天晚上。灯灭了以后，这个名字，她叫了好多次。她的脸一下子烧了起来，一直红到了耳朵。
 
-他应了一声，没有放开她。那天早上，织房的人等到快中午了，才等到他们的少东家。
+“……怀山。”她把脸藏到他的脖子旁边，声音小得快要听不见了。
+
+他低低地笑了，把她抱得更紧了。
+
+“没听清，再叫一声。”
+
+“你明明听清了。”她在他的肩膀上轻轻地打了一下，“你就会逗我。”
+
+那天早上，织房的人等到快中午了，才等到他们的少东家。
 
 ## 第十二章 来接她的人
 
-纪怀山觉得，梁溪最近有点儿不对。
+那以后的日子，过得又安稳又甜。
 
-先是困。晚上她坐在灯下面画图，他去倒一杯茶的工夫，回来她就趴在桌子上睡着了，笔还拿在手里，脸上沾了一块墨。他把她抱到床上，她都没有醒。
+早上，两个人一起出门，纪怀山先把梁溪送到铺子，再去织房。傍晚，他来接她，两个人慢慢地走回家，说说这一天的事。书房里的那张窄床，早就让人搬走了。
+
+过完了年，纪怀山开始觉得，梁溪有点儿不对。
+
+她总是很困。晚上她坐在灯下面画图，他去倒一杯茶的工夫，回来她就趴在桌子上睡着了，笔还拿在手里，脸上沾了一块墨。他把她抱到床上，她都没有醒。
 
 “铺子里太忙了吧？”第二天他问她。
 
 “还好啊，”她打了一个哈欠，“大概是春天到了。”
 
-然后是鱼。她最爱吃清蒸鱼，一个人就能吃掉半条。那天厨房做了一条很新鲜的，刚端上来，她就把筷子放下了，用手捂住了鼻子。
+过了几天，她连最爱吃的清蒸鱼也不吃了。以前她一个人就能吃掉半条，那天厨房做了一条很新鲜的，刚端上来，她就放下筷子，用手捂住了鼻子。
 
 “这条鱼是不是坏了？”
 
@@ -1291,7 +1331,7 @@ keywords: 老夫|lǎo fū|I (used by an old man), 歇息|xiē xi|to rest; to go 
 
 “没坏啊。”
 
-她站起来就往外走，走得太急，刚到门口，眼前就黑了。她听见椅子倒在地上的声音，然后就落在了一个人的怀里。
+他的话还没有说完，梁溪就捂着嘴站了起来，快步往外走。她走得太急，刚到门口，眼前就黑了。她听见椅子倒在地上的声音，然后就落在了一个人的怀里。
 
 “梁溪！”纪怀山抱着她，声音都变了，“去请大夫！快去！”
 
